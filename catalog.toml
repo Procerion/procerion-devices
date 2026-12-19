@@ -1,0 +1,1771 @@
+# Written by tools/build.mjs. Studio checks every file against its SHA-256.
+format = 3
+version = "3.7.0"
+
+[[file]]
+path = "buses/bacnet-ip.toml"
+sha256 = "dbcba9b96f25ff5e9a15656ebec90de3a314a71e319dc5ed5d4897ceae0719ad"
+
+[[file]]
+path = "buses/beckhoff-ebus.toml"
+sha256 = "09b77d5139c76f7ea5460b8d18aabadc094a618f86db6e9ecd4485ea302a90aa"
+
+[[file]]
+path = "buses/beckhoff-kbus.toml"
+sha256 = "7f3bc21e876f48b861cced3233660a896167c33cde4ca1b375e65e41c3ac46cb"
+
+[[file]]
+path = "buses/ethercat.toml"
+sha256 = "5e265af24b26d5bcd305786c38cf3b1b3596bcb942694321abdc428d6cfa3612"
+
+[[file]]
+path = "buses/ethernet-ip.toml"
+sha256 = "e49333fef3d43557134c95cb5b4c5b5c2b44952a6ce028897be9ab0e1069115b"
+
+[[file]]
+path = "buses/ethernet.toml"
+sha256 = "68f420ded3d92a50a5334033b5c394ad962624d32c238282d8df0dd40383ee54"
+
+[[file]]
+path = "buses/modbus-tcp.toml"
+sha256 = "3bdaf590937c3506d7e04024a3b78e5d11460b4c4fc519f7d9c0867c86172cff"
+
+[[file]]
+path = "buses/phoenix-axioline-f.toml"
+sha256 = "3b19e343cf0b9784812eb583a3ef902c6e34e452944da3a78514f62985160cd5"
+
+[[file]]
+path = "buses/phoenix-inline.toml"
+sha256 = "bbbe8e863c246d3a24abc6a70377a671181a547a0ee714d935b8f6f6b510f7cc"
+
+[[file]]
+path = "buses/profinet.toml"
+sha256 = "ea8546c2a5ac05ad44cb76bb88064ff4e2b2aa65347669692446699ff619cbc5"
+
+[[file]]
+path = "buses/wago-kbus.toml"
+sha256 = "3c4c48cf166fbe38af5edcb83356c9e3d1ad44d857e9c00c328181b2a7ab9061"
+
+[[file]]
+path = "buses/weidmuller-u-remote.toml"
+sha256 = "e86f0cd97ef0b9c35dd2132d542305021c81787e1c3fe607d766493ade940c9e"
+
+[[file]]
+path = "vendors/beckhoff/vendor.toml"
+sha256 = "e96ba12c35569592000e00aa36ca8b32901a982b405174c1c7ca3da12c14cf6f"
+
+[[file]]
+path = "vendors/beckhoff/devices/BK1120.toml"
+sha256 = "b70e7860dee0810ea7a3f8a2f8a1c2d8400159e44dd1a870bea246635c29d6c6"
+
+[[file]]
+path = "vendors/beckhoff/devices/EK1100.toml"
+sha256 = "8dfb36dc032f63a4793b6757af6f44754282029f68ce10110e3b96ab60df8c96"
+
+[[file]]
+path = "vendors/beckhoff/devices/EL1004.toml"
+sha256 = "d4560a87bdc9184b0bc0a8199ad4d3f1a82354ee0d01677437cca356856442c6"
+
+[[file]]
+path = "vendors/beckhoff/devices/EL1008.toml"
+sha256 = "a8fe483dd9f13b6382b1eb90cbb588334eba29a279430e88ad9669af046f8cdd"
+
+[[file]]
+path = "vendors/beckhoff/devices/EL1809.toml"
+sha256 = "9c6b5a3befd1eeff5bbb191450ebd8d12decdd955cd14b262a96509001410f3d"
+
+[[file]]
+path = "vendors/beckhoff/devices/EL2004.toml"
+sha256 = "6b97205fcf24e3c826826d44502e2c154031ff3787b541d148b90d08b02b027e"
+
+[[file]]
+path = "vendors/beckhoff/devices/EL2008.toml"
+sha256 = "0ea78f432625926558ca42fd11e17f1a1293e2689d019a100e79f1496d640311"
+
+[[file]]
+path = "vendors/beckhoff/devices/EL2809.toml"
+sha256 = "46a3013acba1d72bcbf32022e439e7d6c765cdbc2c2035384ee38fcc74bc3f9c"
+
+[[file]]
+path = "vendors/beckhoff/devices/EL3062.toml"
+sha256 = "81308c182d5a103720664a7a12fc65b5d0c296220b1b9a1915137f675d304b94"
+
+[[file]]
+path = "vendors/beckhoff/devices/EL3064.toml"
+sha256 = "bca583f6386346ae7934c3c92737463229e66891a15b2e4d7dc9f0a281d96fb5"
+
+[[file]]
+path = "vendors/beckhoff/devices/EL4002.toml"
+sha256 = "25a96ec43fb1c49628e645286fefedea6758059d9880ba7232c5c3c81cc794e3"
+
+[[file]]
+path = "vendors/beckhoff/devices/EL4004.toml"
+sha256 = "824cd2f37fe17eb9c15c6bb3bf5f9bee8399a27a9f8c282d12578849266f7a0e"
+
+[[file]]
+path = "vendors/beckhoff/devices/KL1114.toml"
+sha256 = "52578017d825737c140a231a3b4c6289cb07338a9066efbbc29450e181a454e1"
+
+[[file]]
+path = "vendors/beckhoff/devices/KL2022.toml"
+sha256 = "3dc5bb199371b6e167af10357d685e7d7e9ea7db593dae674e1146c7eda6ef9d"
+
+[[file]]
+path = "vendors/beckhoff/devices/KL2114.toml"
+sha256 = "6683aa3dcf046e6f955c73afbe924172c05194d3c195d50cf98e7fe81a1909f7"
+
+[[file]]
+path = "vendors/beckhoff/devices/KL2134.toml"
+sha256 = "cee640c6dfc86d765014f0ceff0df4314e0809edb36ae9cac62e4a1a4b41e1b7"
+
+[[file]]
+path = "vendors/beckhoff/devices/KL3062.toml"
+sha256 = "0ed5ec32ec36d80eabc96200b09b46ed37a44202fc6d1ab125d5df00e649cefe"
+
+[[file]]
+path = "vendors/beckhoff/devices/KL4004.toml"
+sha256 = "65e1cce6ea33658c36bb424e18c917791634436d3562a16a40a15144a023576a"
+
+[[file]]
+path = "vendors/beckhoff/devices/KL4032.toml"
+sha256 = "04032b9385244ecca7ab4178cb88c9705d8c618401be02053f8a7054b839a649"
+
+[[file]]
+path = "vendors/beckhoff/drawings/BK1120.svg"
+sha256 = "50d01af736a9c1fab3721520b15430c0a209d2560304af0c7268ec3f748b3b47"
+
+[[file]]
+path = "vendors/beckhoff/drawings/EK1100.svg"
+sha256 = "50d01af736a9c1fab3721520b15430c0a209d2560304af0c7268ec3f748b3b47"
+
+[[file]]
+path = "vendors/beckhoff/drawings/EL1004.svg"
+sha256 = "60fa2720f5c820a9c371346dba7faa402f7d4a4026595c26751e4dd987f1056a"
+
+[[file]]
+path = "vendors/beckhoff/drawings/EL1008.svg"
+sha256 = "60fa2720f5c820a9c371346dba7faa402f7d4a4026595c26751e4dd987f1056a"
+
+[[file]]
+path = "vendors/beckhoff/drawings/EL1809.svg"
+sha256 = "60fa2720f5c820a9c371346dba7faa402f7d4a4026595c26751e4dd987f1056a"
+
+[[file]]
+path = "vendors/beckhoff/drawings/EL2004.svg"
+sha256 = "60fa2720f5c820a9c371346dba7faa402f7d4a4026595c26751e4dd987f1056a"
+
+[[file]]
+path = "vendors/beckhoff/drawings/EL2008.svg"
+sha256 = "60fa2720f5c820a9c371346dba7faa402f7d4a4026595c26751e4dd987f1056a"
+
+[[file]]
+path = "vendors/beckhoff/drawings/EL2809.svg"
+sha256 = "60fa2720f5c820a9c371346dba7faa402f7d4a4026595c26751e4dd987f1056a"
+
+[[file]]
+path = "vendors/beckhoff/drawings/EL3062.svg"
+sha256 = "60fa2720f5c820a9c371346dba7faa402f7d4a4026595c26751e4dd987f1056a"
+
+[[file]]
+path = "vendors/beckhoff/drawings/EL3064.svg"
+sha256 = "60fa2720f5c820a9c371346dba7faa402f7d4a4026595c26751e4dd987f1056a"
+
+[[file]]
+path = "vendors/beckhoff/drawings/EL4002.svg"
+sha256 = "60fa2720f5c820a9c371346dba7faa402f7d4a4026595c26751e4dd987f1056a"
+
+[[file]]
+path = "vendors/beckhoff/drawings/EL4004.svg"
+sha256 = "60fa2720f5c820a9c371346dba7faa402f7d4a4026595c26751e4dd987f1056a"
+
+[[file]]
+path = "vendors/beckhoff/drawings/KL1114.svg"
+sha256 = "5b5ef9d18af85462b22d9263199dffa93f9300e712845a251d098ca4440eba91"
+
+[[file]]
+path = "vendors/beckhoff/drawings/KL2022.svg"
+sha256 = "2887caa5bd18c1a5b06fbc8fa4efde1c76fdd7efe1808d32e6b5a1e8895a36b3"
+
+[[file]]
+path = "vendors/beckhoff/drawings/KL2114.svg"
+sha256 = "461920c4d6485183e57103a50cc1f52542af380ad143cd86b0dd39476eb74b00"
+
+[[file]]
+path = "vendors/beckhoff/drawings/KL2134.svg"
+sha256 = "461920c4d6485183e57103a50cc1f52542af380ad143cd86b0dd39476eb74b00"
+
+[[file]]
+path = "vendors/beckhoff/drawings/KL3062.svg"
+sha256 = "60fa2720f5c820a9c371346dba7faa402f7d4a4026595c26751e4dd987f1056a"
+
+[[file]]
+path = "vendors/beckhoff/drawings/KL4004.svg"
+sha256 = "60fa2720f5c820a9c371346dba7faa402f7d4a4026595c26751e4dd987f1056a"
+
+[[file]]
+path = "vendors/beckhoff/drawings/KL4032.svg"
+sha256 = "60fa2720f5c820a9c371346dba7faa402f7d4a4026595c26751e4dd987f1056a"
+
+[[file]]
+path = "vendors/phoenix-contact/vendor.toml"
+sha256 = "235fe7c3567925369dc1115d096648e84f8f29f71ea5d1734969e23c91da20ba"
+
+[[file]]
+path = "vendors/wago/vendor.toml"
+sha256 = "b0a6dc4034e779731563e85d1cb303aebc3ca53bbec2c085e1e55b9c4e8ef4b2"
+
+[[file]]
+path = "vendors/wago/devices/750-1400.toml"
+sha256 = "1b85d1a64eb2c2702cf6fef25beb4967ba8d1af17954699c4841550966e6c879"
+
+[[file]]
+path = "vendors/wago/devices/750-1402.toml"
+sha256 = "7838760740196e229cf118eaf0dd6622147d37f9464516f6304b1d4f636f958e"
+
+[[file]]
+path = "vendors/wago/devices/750-1405.toml"
+sha256 = "2cf1aa83218387596dc4976c69d3d5dbb44ed3bc6d963c5796ecccdbf6569878"
+
+[[file]]
+path = "vendors/wago/devices/750-1406.toml"
+sha256 = "4c1d1cbd1544dea761617ba341c66d7091bd975846a4a2e33a58a3e2654cc683"
+
+[[file]]
+path = "vendors/wago/devices/750-1407.toml"
+sha256 = "5ee2cef00aacddfbac0a8294e9e7b86560e1c83790d73f9ce1c6c5d328cd8449"
+
+[[file]]
+path = "vendors/wago/devices/750-1415.toml"
+sha256 = "ab0e46ded85b2ce2464c8e83eaa2d441290f271ceff6c77a120227c9134ef2eb"
+
+[[file]]
+path = "vendors/wago/devices/750-1416.toml"
+sha256 = "f7773a1ad117b4685f2ca96a4d9e7e48f6e1278a4033b38377a950efaf2eb29f"
+
+[[file]]
+path = "vendors/wago/devices/750-1417.toml"
+sha256 = "3a75a2f9c25413ec687f3e60e117a26866dda6d2315044b18afc87f6702d9b20"
+
+[[file]]
+path = "vendors/wago/devices/750-1418.toml"
+sha256 = "aec292856b9480b9f2ea74c7cde6ba69e958a83c16e5a59f09669c30d769614a"
+
+[[file]]
+path = "vendors/wago/devices/750-1420.toml"
+sha256 = "766af31b1c4ee93240eccef8428e57625fef5c32705c12e8091299d6ec3d1dc7"
+
+[[file]]
+path = "vendors/wago/devices/750-1421.toml"
+sha256 = "f9a855727a4bddec6be02c0b9d6a41c8ed39c757630e5d8bcf2f29db13c4a7df"
+
+[[file]]
+path = "vendors/wago/devices/750-1422.toml"
+sha256 = "561e27d10975fc36fb2d881d917698cfdd16c61a9b3042830a4daafdbc37a69d"
+
+[[file]]
+path = "vendors/wago/devices/750-1423.toml"
+sha256 = "040b27109833f7846263b8d123e778965e7c5ec885db157fa80b07693155ef56"
+
+[[file]]
+path = "vendors/wago/devices/750-1500.toml"
+sha256 = "6a5f2dc2b06cc89171723397ba00f2785d05d99c3f82e45a6556eaca60c5549b"
+
+[[file]]
+path = "vendors/wago/devices/750-1501.toml"
+sha256 = "3ee90245b68d5bfb9fed30cd8f31621bca5c1b9737baa3b5bb9950532f0a497b"
+
+[[file]]
+path = "vendors/wago/devices/750-1504.toml"
+sha256 = "bcf62572af9bcb22aeef44f1007ce8b08d07ef520406ff7d50b2d619e4096345"
+
+[[file]]
+path = "vendors/wago/devices/750-1505.toml"
+sha256 = "ceac19bec33866cbaf8c9f62710dacf61b8009d598908260864fd2dfb5761d5d"
+
+[[file]]
+path = "vendors/wago/devices/750-1515.toml"
+sha256 = "93c590cd3b323d5b333e21e7407aae0d146b75a0573bd76e2247bd09de29e137"
+
+[[file]]
+path = "vendors/wago/devices/750-1516.toml"
+sha256 = "7535de3815c25cda15d5fc436c44b0c3139022f9e228a448b3afd46a2766c3b7"
+
+[[file]]
+path = "vendors/wago/devices/750-362.toml"
+sha256 = "fc2df5fd7657da074247458f5bb51ff38907fdafec77b70d945450747fa2e7a6"
+
+[[file]]
+path = "vendors/wago/devices/750-375.toml"
+sha256 = "26b9b42365fcb17f3f1ee51fb066ca7af05140bfcf346b6a10b9a32733453ce6"
+
+[[file]]
+path = "vendors/wago/devices/750-400.toml"
+sha256 = "6452bce7ef40f99e65e035e7c844ac8997ee62b1a87079c6691b1921e186e47d"
+
+[[file]]
+path = "vendors/wago/devices/750-401.toml"
+sha256 = "d15673030104fbb0de8e9750877b3390fb3ac19228338f8699b28572f7c210f6"
+
+[[file]]
+path = "vendors/wago/devices/750-402.toml"
+sha256 = "73770f7c2526bc670c5bb9904d91498721f2e52fdcc393603f086151b48ed25e"
+
+[[file]]
+path = "vendors/wago/devices/750-403.toml"
+sha256 = "aff7aeedb505bc6f24b461a97df725da5561c2d58f19ab2652e60b981405ae5c"
+
+[[file]]
+path = "vendors/wago/devices/750-405.toml"
+sha256 = "a7cd3570e2e95bdbc09fc5c24540b831f91dba04bda1c24c22a3cd453eee9cd3"
+
+[[file]]
+path = "vendors/wago/devices/750-406.toml"
+sha256 = "1d1894d6585bcbb9834adc2c741c65a45f3eb2f5eb7b3562a3860887709d2f41"
+
+[[file]]
+path = "vendors/wago/devices/750-407.toml"
+sha256 = "c42c0b306c27e904134482a08ab61fbb75951ba95cb787d87fc23679b5771592"
+
+[[file]]
+path = "vendors/wago/devices/750-408.toml"
+sha256 = "b8dda474ba14889accd498fe089476c3800269e641003277cab7b0fd79f1220d"
+
+[[file]]
+path = "vendors/wago/devices/750-409.toml"
+sha256 = "4642c224857c21fb8864067873c666964fd38d09e1b4f6d7ccd1b83223b8de1b"
+
+[[file]]
+path = "vendors/wago/devices/750-410.toml"
+sha256 = "baf920a75dc2409d7db16285c094e104a2a164b20076d0e979697ac39098791b"
+
+[[file]]
+path = "vendors/wago/devices/750-411.toml"
+sha256 = "2b02c1991afcc897bad26868a9ed42fa46765c829ca97ae8e5a9655dfc6d89c1"
+
+[[file]]
+path = "vendors/wago/devices/750-412.toml"
+sha256 = "1eecb046ec02de6cb628d20bc516d65ce53ec12563d5a957407cbc63424fe78a"
+
+[[file]]
+path = "vendors/wago/devices/750-414.toml"
+sha256 = "ce811dc2759e9bf244d65a2977ffeaa294a60b81d229e27375e6a0f8fb528704"
+
+[[file]]
+path = "vendors/wago/devices/750-415.toml"
+sha256 = "be0ae4c4ef2a506f0f3e7e98a0f6dccd4f2c88297b5ea089489b3e7c0d671d41"
+
+[[file]]
+path = "vendors/wago/devices/750-421.toml"
+sha256 = "fde2a9d7e6c2fc73ca25559f1fda1d97d26722ca96c22d0bd93bb4d2b0c461b1"
+
+[[file]]
+path = "vendors/wago/devices/750-424.toml"
+sha256 = "0879a7721ecf866c0d74efc7e53a53df5f873c4db55578444f5d9f248cbacf82"
+
+[[file]]
+path = "vendors/wago/devices/750-427.toml"
+sha256 = "c5d20b72eb7f68d2280c596e7258b4ad804329f339ae70d2ac4abeff55927b6d"
+
+[[file]]
+path = "vendors/wago/devices/750-430.toml"
+sha256 = "374f0650c486465dbbbc622e150f8eb74aaf700fc97d372dcca50cee62b33d89"
+
+[[file]]
+path = "vendors/wago/devices/750-431.toml"
+sha256 = "c666a53f528a0f8f75c56523c5df31403ff0a98c87088523dd662bd3935381b4"
+
+[[file]]
+path = "vendors/wago/devices/750-432.toml"
+sha256 = "c918272e998bcaaef6e671373c2621ae55b5e1232184ff83df64ef4713529b54"
+
+[[file]]
+path = "vendors/wago/devices/750-433.toml"
+sha256 = "e0db1d6a52d7cc59d6976be5fffdc32164bf055ec981b708ea5db70e66419bd2"
+
+[[file]]
+path = "vendors/wago/devices/750-436.toml"
+sha256 = "cca94af8689a05494cad0dd13cd026c47678284dada5ce1acc18cc9eb6b014cc"
+
+[[file]]
+path = "vendors/wago/devices/750-437.toml"
+sha256 = "54c7deb434296a54124d9ad3c228a6150dca49085d5fec3e78ec794bf3683631"
+
+[[file]]
+path = "vendors/wago/devices/750-451.toml"
+sha256 = "6c2954878ed453a6332bba61a2f11a1cf2e60ef9a22df82aa7dd17bd3aa9d1a1"
+
+[[file]]
+path = "vendors/wago/devices/750-452.toml"
+sha256 = "84084ac65dc438fa6a7209d06c84e8dbbf7b5d4759122015390d039f74ca2a32"
+
+[[file]]
+path = "vendors/wago/devices/750-453.toml"
+sha256 = "70b76efefcc437320d119220ff6f127d06963803676eb74253ba373756fbe0c7"
+
+[[file]]
+path = "vendors/wago/devices/750-454.toml"
+sha256 = "a54c5fa8cc93a659edf25169a4c42d682510cc3f8a43c72f031ab43ed45286bc"
+
+[[file]]
+path = "vendors/wago/devices/750-455.toml"
+sha256 = "47b66d52d24a6bf74678e9b875c5d6bfadee905554c1f85e89fc494f999f80c1"
+
+[[file]]
+path = "vendors/wago/devices/750-456.toml"
+sha256 = "d13661d34cf762127ce9f70bb7a50fda06b51be99e661f80a4df589de8ed8fd2"
+
+[[file]]
+path = "vendors/wago/devices/750-457.toml"
+sha256 = "163355f1582a773b2750b01e5f219b0170ed9aa2f58ee55b4f2f8efeef155e09"
+
+[[file]]
+path = "vendors/wago/devices/750-459.toml"
+sha256 = "24e835aa838b8fd61ab25023761b53af7c973275f887fc677903372f831a15b6"
+
+[[file]]
+path = "vendors/wago/devices/750-460.toml"
+sha256 = "02e4520b4e8349f09a38517ab02fc7b8314a12f5602e1a0aac1953191b58a6e3"
+
+[[file]]
+path = "vendors/wago/devices/750-461.toml"
+sha256 = "d9dcf47345c00bf9fe05af1eb18fa8432797f2390c89751e5fc52ade5fce0558"
+
+[[file]]
+path = "vendors/wago/devices/750-464.toml"
+sha256 = "cc9d69f7ba68ad383c0b61a7064ab1679947c7015df0603a890415bd3a325d77"
+
+[[file]]
+path = "vendors/wago/devices/750-465.toml"
+sha256 = "fd4a2b4edff72f2a6c060e7c1b96885b67796de4b0d62e6ea10c3c565098e374"
+
+[[file]]
+path = "vendors/wago/devices/750-466.toml"
+sha256 = "0f0e102d676d6a10c58e6c290b411c5c880ab1b026f4291842db34a28b6c0c1f"
+
+[[file]]
+path = "vendors/wago/devices/750-467.toml"
+sha256 = "a18b4c52006e8f8f88936c0219942e20f997dbd2b2c3fb00946378f14d45d4d8"
+
+[[file]]
+path = "vendors/wago/devices/750-468.toml"
+sha256 = "cabad3fb01730a12d688ab178c96b40076046ce7d2cda8add164d4d3b1f6ac7b"
+
+[[file]]
+path = "vendors/wago/devices/750-469.toml"
+sha256 = "4d8ee849e437d08342f19e5116ec4712e518df8ae7c0c19f6e7b7bc632048d0e"
+
+[[file]]
+path = "vendors/wago/devices/750-472.toml"
+sha256 = "9388ee4f9338132d5a5cd136efb76b6fce8bcc392d48a75e402e3342274d858a"
+
+[[file]]
+path = "vendors/wago/devices/750-474.toml"
+sha256 = "8909966bc8d65fec28a0e7a8fa27b02b48c032c5a7120e993d8d096aab042525"
+
+[[file]]
+path = "vendors/wago/devices/750-475.toml"
+sha256 = "b94275ca199de01fed6f557d9c056f9d025daa8f2d7f780293c9248c2469357f"
+
+[[file]]
+path = "vendors/wago/devices/750-476.toml"
+sha256 = "8d8debe12a7ce9df7d7af9cd6cc7321122fa1df3315e7c28361d0d96c383cea2"
+
+[[file]]
+path = "vendors/wago/devices/750-477.toml"
+sha256 = "ad3009808ecc7dc7199bef66f112d3066aa117c919f0490052165d43300aeb59"
+
+[[file]]
+path = "vendors/wago/devices/750-478.toml"
+sha256 = "1d38ac638668235ebd56fe232bc46f071f9b08062ff1215f5f79bde890d638ec"
+
+[[file]]
+path = "vendors/wago/devices/750-479.toml"
+sha256 = "19ce810fb991a4092380daf6e7e335d3cd320a9aab290a8c3cd687ed7a6d7158"
+
+[[file]]
+path = "vendors/wago/devices/750-480.toml"
+sha256 = "60634519ec065053717acccff3be1f5c8b1810ab234a4c58e617daecc8e849e9"
+
+[[file]]
+path = "vendors/wago/devices/750-481.toml"
+sha256 = "3708ecaa81d81b749ea7272ee6748ab86f2a73f410bcdad4be027451b9a16718"
+
+[[file]]
+path = "vendors/wago/devices/750-483.toml"
+sha256 = "3f6137549b0af317948642f4e6e57adf5f5fac06969775e92a2c74c03909fd3b"
+
+[[file]]
+path = "vendors/wago/devices/750-485.toml"
+sha256 = "c4f932630b0aceaabd20e742f549e81d0dfdeadf23a5390f433049eadc7a4762"
+
+[[file]]
+path = "vendors/wago/devices/750-487.toml"
+sha256 = "1a1e6891d38dd0c6d45f889b2c77a61fbb3257db57d2abd73543b5a4a5fa46e8"
+
+[[file]]
+path = "vendors/wago/devices/750-492.toml"
+sha256 = "94627e0ca027c1dc610a0a8d2504653aedfe9aad58f849ce8b5b210e2c3e03c5"
+
+[[file]]
+path = "vendors/wago/devices/750-495.toml"
+sha256 = "edf7edf398e86e5fa1132e750b8234489a112fc4f7d10f6ca49f7927a6f3d2bc"
+
+[[file]]
+path = "vendors/wago/devices/750-496.toml"
+sha256 = "98f78f4221f7abb11e783841ea809b49577b4cc6a0b26c8f49b92635a2b75983"
+
+[[file]]
+path = "vendors/wago/devices/750-497.toml"
+sha256 = "f49f5d292136e0c709961c97f29998d4ce6bdebbdfa2ffb9f6b207b77a1f7a1c"
+
+[[file]]
+path = "vendors/wago/devices/750-501.toml"
+sha256 = "2fd05fb15aec8e684e911dbcef27df21d9580b61e2cd9801386891362e06cb06"
+
+[[file]]
+path = "vendors/wago/devices/750-502.toml"
+sha256 = "47b2b8c04a60bcb75809255308f83d09f634c5d46574217f9e174271b81ce354"
+
+[[file]]
+path = "vendors/wago/devices/750-504.toml"
+sha256 = "f63f6e4db65176ba55b1579797e1271d9892a429d3298bbdf796a9f7123bfaf6"
+
+[[file]]
+path = "vendors/wago/devices/750-507.toml"
+sha256 = "7726d1138686b4df23bae1431d386d23c09b325c5eaf4be3ab0d1a33e71e22e9"
+
+[[file]]
+path = "vendors/wago/devices/750-508.toml"
+sha256 = "cce6ff7d729bfb8af60cfe6807dfb58c1bd750ab1f6122f33cb5ef2904ad8933"
+
+[[file]]
+path = "vendors/wago/devices/750-509.toml"
+sha256 = "818f52a74420912a914779d1f63d2a1432cb304dc7de9fb9b8246b7dbce90dd6"
+
+[[file]]
+path = "vendors/wago/devices/750-512.toml"
+sha256 = "2a150b2c9284292f64d366a181dbd11f0a2a4256a799b1fa6591134eb5440e10"
+
+[[file]]
+path = "vendors/wago/devices/750-513.toml"
+sha256 = "1166b45577b1d2d99ec65e814343d5927ebd2b0d0ea1d22fb0d131618b9c3b9c"
+
+[[file]]
+path = "vendors/wago/devices/750-514.toml"
+sha256 = "1cd0daf5985c7a8b3372d1888cc6efd0a218215f7f76a5ce6d3063ba09eef70e"
+
+[[file]]
+path = "vendors/wago/devices/750-516.toml"
+sha256 = "7303652c2cf6021d7337ac5e6264d7efd7ad01f547817babd8a1fd8e6a1b7795"
+
+[[file]]
+path = "vendors/wago/devices/750-517.toml"
+sha256 = "2309956851f33567e348af49b0fdefeeb7dc717eb677d9e5364402e0552ffca5"
+
+[[file]]
+path = "vendors/wago/devices/750-519.toml"
+sha256 = "e999e2459b5ca7268172bcb437ba0ec67cc35997ba40e1f30fcb9d8d6f5fca58"
+
+[[file]]
+path = "vendors/wago/devices/750-530.toml"
+sha256 = "e1df89bca5d0c3facff34e7128e01b367c59e28da17bf2b9a2c087128cee953d"
+
+[[file]]
+path = "vendors/wago/devices/750-531.toml"
+sha256 = "994ce8524fbd10506c842e0c383d928142c69e9ba8ea84685fdb81c918542652"
+
+[[file]]
+path = "vendors/wago/devices/750-532.toml"
+sha256 = "5884fc0e01558fe102b08156d31588cf110b3cd7467e512ba61cc8d6dfcbf1fa"
+
+[[file]]
+path = "vendors/wago/devices/750-536.toml"
+sha256 = "c571fb1b4214955de1220bd16e2ce25703071a041b4c4bf47fd4c7aea218ceef"
+
+[[file]]
+path = "vendors/wago/devices/750-537.toml"
+sha256 = "9e28adcf93015af557f55f9670a11540dc7e5a4d039b64414aaa178bae508fca"
+
+[[file]]
+path = "vendors/wago/devices/750-550.toml"
+sha256 = "a6007b0714e9937743eb05e4d039a06bded5959ab28aa452b54397b5d77dcf43"
+
+[[file]]
+path = "vendors/wago/devices/750-552.toml"
+sha256 = "dc353d0808acb437b87c3637761fe472bbc33e289807ccf0c8d34a2e9f00007d"
+
+[[file]]
+path = "vendors/wago/devices/750-553.toml"
+sha256 = "944f773f30e8faf510515dbff63685412442a7d527d0637da59a71a5ae6b89e9"
+
+[[file]]
+path = "vendors/wago/devices/750-554.toml"
+sha256 = "41fe0092df3c52492ab137e880119556ce80bbd8c3ab45c111e03a22d9ce42d0"
+
+[[file]]
+path = "vendors/wago/devices/750-555.toml"
+sha256 = "08926f2828ca569046f7ee184088cb11fa7c2ade008564c873200ed235e38fe6"
+
+[[file]]
+path = "vendors/wago/devices/750-556.toml"
+sha256 = "899ee6f7b9c2f8387d3d5d04d4ea823b58a2202147b2de0be18bdcc417ae1de4"
+
+[[file]]
+path = "vendors/wago/devices/750-557.toml"
+sha256 = "c740a7577176408eac4934e5bc1c47e04f31ba0a968577cca12297dcd5dd90c6"
+
+[[file]]
+path = "vendors/wago/devices/750-559.toml"
+sha256 = "d12003cc7066ffed980d221ff51b21f149036413af60439bf952c29b220eff7c"
+
+[[file]]
+path = "vendors/wago/devices/750-560.toml"
+sha256 = "27e176476e073add77dbec5a87c5815de970ee85475f9eefc4d03a0cc5e07932"
+
+[[file]]
+path = "vendors/wago/devices/750-562.toml"
+sha256 = "f61d825c4dc9a1fbaed2806bfe105508f7fd0b266e5d782f88bb82ed77501c5d"
+
+[[file]]
+path = "vendors/wago/devices/750-563.toml"
+sha256 = "7fee3adb3bf9b514e0c42176c7a37fdd78f56cb99b14e2d0d3ef43267f4254e1"
+
+[[file]]
+path = "vendors/wago/devices/750-585.toml"
+sha256 = "c242164048fa714dec579ee3cb0c1e334269abffaa82ede7ca622128fea4cfc4"
+
+[[file]]
+path = "vendors/wago/devices/750-643.toml"
+sha256 = "282ebd3f7a61d06079d14cc2d8d8bf05f45ae80f35ad602673cc776c92bed04a"
+
+[[file]]
+path = "vendors/wago/devices/750-652.toml"
+sha256 = "e947827b14e1308bd0dcf49cda95fab46d914950bb119b132fd526c2ff953572"
+
+[[file]]
+path = "vendors/wago/devices/750-8212.toml"
+sha256 = "269039ac775557dfee49dbf9f0fb33dbbe0195f0a8cd4b6f1bcbeac462d59f5f"
+
+[[file]]
+path = "vendors/wago/devices/753-1646.toml"
+sha256 = "8579d80d81a42b1713221f204a9ae52d06ef31c3c37873d3c303866350027abb"
+
+[[file]]
+path = "vendors/wago/devices/753-646.toml"
+sha256 = "00a99f4adc0b97ad3e2ee9f80b0cbf1b495700f7f1745c31dde54499476f9fb4"
+
+[[file]]
+path = "vendors/wago/devices/753-647.toml"
+sha256 = "26cf9498854ba7cb151ba3a2a5724e7fe8cdf6c53c451cb60091cdaa72a29ee9"
+
+[[file]]
+path = "vendors/wago/drawings/750-1400.svg"
+sha256 = "82773f6a0e6cb856129c92027a91c28f5379242c7d63a17948f563949c9c053b"
+
+[[file]]
+path = "vendors/wago/drawings/750-1402.svg"
+sha256 = "82773f6a0e6cb856129c92027a91c28f5379242c7d63a17948f563949c9c053b"
+
+[[file]]
+path = "vendors/wago/drawings/750-1405.svg"
+sha256 = "82773f6a0e6cb856129c92027a91c28f5379242c7d63a17948f563949c9c053b"
+
+[[file]]
+path = "vendors/wago/drawings/750-1406.svg"
+sha256 = "82773f6a0e6cb856129c92027a91c28f5379242c7d63a17948f563949c9c053b"
+
+[[file]]
+path = "vendors/wago/drawings/750-1407.svg"
+sha256 = "82773f6a0e6cb856129c92027a91c28f5379242c7d63a17948f563949c9c053b"
+
+[[file]]
+path = "vendors/wago/drawings/750-1415.svg"
+sha256 = "0b1e4860c9f0fa205a9446727dad79b37abaf913597c0dd00a14e442a132cb31"
+
+[[file]]
+path = "vendors/wago/drawings/750-1416.svg"
+sha256 = "0b1e4860c9f0fa205a9446727dad79b37abaf913597c0dd00a14e442a132cb31"
+
+[[file]]
+path = "vendors/wago/drawings/750-1417.svg"
+sha256 = "0b1e4860c9f0fa205a9446727dad79b37abaf913597c0dd00a14e442a132cb31"
+
+[[file]]
+path = "vendors/wago/drawings/750-1418.svg"
+sha256 = "0b1e4860c9f0fa205a9446727dad79b37abaf913597c0dd00a14e442a132cb31"
+
+[[file]]
+path = "vendors/wago/drawings/750-1420.svg"
+sha256 = "5b5ef9d18af85462b22d9263199dffa93f9300e712845a251d098ca4440eba91"
+
+[[file]]
+path = "vendors/wago/drawings/750-1421.svg"
+sha256 = "5b5ef9d18af85462b22d9263199dffa93f9300e712845a251d098ca4440eba91"
+
+[[file]]
+path = "vendors/wago/drawings/750-1422.svg"
+sha256 = "5b5ef9d18af85462b22d9263199dffa93f9300e712845a251d098ca4440eba91"
+
+[[file]]
+path = "vendors/wago/drawings/750-1423.svg"
+sha256 = "5b5ef9d18af85462b22d9263199dffa93f9300e712845a251d098ca4440eba91"
+
+[[file]]
+path = "vendors/wago/drawings/750-1500.svg"
+sha256 = "f29bf4a626fb0f712ada2fb809d5bcc884a16b9e2a92ffa2d547bb7ddffe445d"
+
+[[file]]
+path = "vendors/wago/drawings/750-1501.svg"
+sha256 = "f29bf4a626fb0f712ada2fb809d5bcc884a16b9e2a92ffa2d547bb7ddffe445d"
+
+[[file]]
+path = "vendors/wago/drawings/750-1504.svg"
+sha256 = "f29bf4a626fb0f712ada2fb809d5bcc884a16b9e2a92ffa2d547bb7ddffe445d"
+
+[[file]]
+path = "vendors/wago/drawings/750-1505.svg"
+sha256 = "f29bf4a626fb0f712ada2fb809d5bcc884a16b9e2a92ffa2d547bb7ddffe445d"
+
+[[file]]
+path = "vendors/wago/drawings/750-1515.svg"
+sha256 = "b9e95ba95839a10e89dfdb7ce342203676feecea3a3f45682af90d6d59fa1040"
+
+[[file]]
+path = "vendors/wago/drawings/750-1516.svg"
+sha256 = "b9e95ba95839a10e89dfdb7ce342203676feecea3a3f45682af90d6d59fa1040"
+
+[[file]]
+path = "vendors/wago/drawings/750-362.svg"
+sha256 = "50d01af736a9c1fab3721520b15430c0a209d2560304af0c7268ec3f748b3b47"
+
+[[file]]
+path = "vendors/wago/drawings/750-375.svg"
+sha256 = "50d01af736a9c1fab3721520b15430c0a209d2560304af0c7268ec3f748b3b47"
+
+[[file]]
+path = "vendors/wago/drawings/750-400.svg"
+sha256 = "4ab522d1ea3ff670a4fd50fc72a03c2890489bf59daeb5c3627a39e6b8c9b5d5"
+
+[[file]]
+path = "vendors/wago/drawings/750-401.svg"
+sha256 = "4ab522d1ea3ff670a4fd50fc72a03c2890489bf59daeb5c3627a39e6b8c9b5d5"
+
+[[file]]
+path = "vendors/wago/drawings/750-402.svg"
+sha256 = "5b5ef9d18af85462b22d9263199dffa93f9300e712845a251d098ca4440eba91"
+
+[[file]]
+path = "vendors/wago/drawings/750-403.svg"
+sha256 = "5b5ef9d18af85462b22d9263199dffa93f9300e712845a251d098ca4440eba91"
+
+[[file]]
+path = "vendors/wago/drawings/750-405.svg"
+sha256 = "4ab522d1ea3ff670a4fd50fc72a03c2890489bf59daeb5c3627a39e6b8c9b5d5"
+
+[[file]]
+path = "vendors/wago/drawings/750-406.svg"
+sha256 = "4ab522d1ea3ff670a4fd50fc72a03c2890489bf59daeb5c3627a39e6b8c9b5d5"
+
+[[file]]
+path = "vendors/wago/drawings/750-407.svg"
+sha256 = "4ab522d1ea3ff670a4fd50fc72a03c2890489bf59daeb5c3627a39e6b8c9b5d5"
+
+[[file]]
+path = "vendors/wago/drawings/750-408.svg"
+sha256 = "5b5ef9d18af85462b22d9263199dffa93f9300e712845a251d098ca4440eba91"
+
+[[file]]
+path = "vendors/wago/drawings/750-409.svg"
+sha256 = "5b5ef9d18af85462b22d9263199dffa93f9300e712845a251d098ca4440eba91"
+
+[[file]]
+path = "vendors/wago/drawings/750-410.svg"
+sha256 = "4ab522d1ea3ff670a4fd50fc72a03c2890489bf59daeb5c3627a39e6b8c9b5d5"
+
+[[file]]
+path = "vendors/wago/drawings/750-411.svg"
+sha256 = "4ab522d1ea3ff670a4fd50fc72a03c2890489bf59daeb5c3627a39e6b8c9b5d5"
+
+[[file]]
+path = "vendors/wago/drawings/750-412.svg"
+sha256 = "4ab522d1ea3ff670a4fd50fc72a03c2890489bf59daeb5c3627a39e6b8c9b5d5"
+
+[[file]]
+path = "vendors/wago/drawings/750-414.svg"
+sha256 = "5b5ef9d18af85462b22d9263199dffa93f9300e712845a251d098ca4440eba91"
+
+[[file]]
+path = "vendors/wago/drawings/750-415.svg"
+sha256 = "5b5ef9d18af85462b22d9263199dffa93f9300e712845a251d098ca4440eba91"
+
+[[file]]
+path = "vendors/wago/drawings/750-421.svg"
+sha256 = "4ab522d1ea3ff670a4fd50fc72a03c2890489bf59daeb5c3627a39e6b8c9b5d5"
+
+[[file]]
+path = "vendors/wago/drawings/750-424.svg"
+sha256 = "4ab522d1ea3ff670a4fd50fc72a03c2890489bf59daeb5c3627a39e6b8c9b5d5"
+
+[[file]]
+path = "vendors/wago/drawings/750-427.svg"
+sha256 = "4ab522d1ea3ff670a4fd50fc72a03c2890489bf59daeb5c3627a39e6b8c9b5d5"
+
+[[file]]
+path = "vendors/wago/drawings/750-430.svg"
+sha256 = "0b1e4860c9f0fa205a9446727dad79b37abaf913597c0dd00a14e442a132cb31"
+
+[[file]]
+path = "vendors/wago/drawings/750-431.svg"
+sha256 = "0b1e4860c9f0fa205a9446727dad79b37abaf913597c0dd00a14e442a132cb31"
+
+[[file]]
+path = "vendors/wago/drawings/750-432.svg"
+sha256 = "5b5ef9d18af85462b22d9263199dffa93f9300e712845a251d098ca4440eba91"
+
+[[file]]
+path = "vendors/wago/drawings/750-433.svg"
+sha256 = "5b5ef9d18af85462b22d9263199dffa93f9300e712845a251d098ca4440eba91"
+
+[[file]]
+path = "vendors/wago/drawings/750-436.svg"
+sha256 = "0b1e4860c9f0fa205a9446727dad79b37abaf913597c0dd00a14e442a132cb31"
+
+[[file]]
+path = "vendors/wago/drawings/750-437.svg"
+sha256 = "0b1e4860c9f0fa205a9446727dad79b37abaf913597c0dd00a14e442a132cb31"
+
+[[file]]
+path = "vendors/wago/drawings/750-451.svg"
+sha256 = "1f86f360c7a6bda6d27cd7771755adc255b5deefe02f4d331e918a4e117630e7"
+
+[[file]]
+path = "vendors/wago/drawings/750-452.svg"
+sha256 = "7df474db731384ec39f542aeb5c6098a01b5442319753438144cea97d16667c2"
+
+[[file]]
+path = "vendors/wago/drawings/750-453.svg"
+sha256 = "374e6e66fd73a4291c1f5b7eb44ab21976e2084a5034734dd0156d6cde03e854"
+
+[[file]]
+path = "vendors/wago/drawings/750-454.svg"
+sha256 = "7df474db731384ec39f542aeb5c6098a01b5442319753438144cea97d16667c2"
+
+[[file]]
+path = "vendors/wago/drawings/750-455.svg"
+sha256 = "374e6e66fd73a4291c1f5b7eb44ab21976e2084a5034734dd0156d6cde03e854"
+
+[[file]]
+path = "vendors/wago/drawings/750-456.svg"
+sha256 = "7df474db731384ec39f542aeb5c6098a01b5442319753438144cea97d16667c2"
+
+[[file]]
+path = "vendors/wago/drawings/750-457.svg"
+sha256 = "374e6e66fd73a4291c1f5b7eb44ab21976e2084a5034734dd0156d6cde03e854"
+
+[[file]]
+path = "vendors/wago/drawings/750-459.svg"
+sha256 = "374e6e66fd73a4291c1f5b7eb44ab21976e2084a5034734dd0156d6cde03e854"
+
+[[file]]
+path = "vendors/wago/drawings/750-460.svg"
+sha256 = "374e6e66fd73a4291c1f5b7eb44ab21976e2084a5034734dd0156d6cde03e854"
+
+[[file]]
+path = "vendors/wago/drawings/750-461.svg"
+sha256 = "7df474db731384ec39f542aeb5c6098a01b5442319753438144cea97d16667c2"
+
+[[file]]
+path = "vendors/wago/drawings/750-464.svg"
+sha256 = "374e6e66fd73a4291c1f5b7eb44ab21976e2084a5034734dd0156d6cde03e854"
+
+[[file]]
+path = "vendors/wago/drawings/750-465.svg"
+sha256 = "7df474db731384ec39f542aeb5c6098a01b5442319753438144cea97d16667c2"
+
+[[file]]
+path = "vendors/wago/drawings/750-466.svg"
+sha256 = "7df474db731384ec39f542aeb5c6098a01b5442319753438144cea97d16667c2"
+
+[[file]]
+path = "vendors/wago/drawings/750-467.svg"
+sha256 = "7df474db731384ec39f542aeb5c6098a01b5442319753438144cea97d16667c2"
+
+[[file]]
+path = "vendors/wago/drawings/750-468.svg"
+sha256 = "374e6e66fd73a4291c1f5b7eb44ab21976e2084a5034734dd0156d6cde03e854"
+
+[[file]]
+path = "vendors/wago/drawings/750-469.svg"
+sha256 = "7df474db731384ec39f542aeb5c6098a01b5442319753438144cea97d16667c2"
+
+[[file]]
+path = "vendors/wago/drawings/750-472.svg"
+sha256 = "7df474db731384ec39f542aeb5c6098a01b5442319753438144cea97d16667c2"
+
+[[file]]
+path = "vendors/wago/drawings/750-474.svg"
+sha256 = "7df474db731384ec39f542aeb5c6098a01b5442319753438144cea97d16667c2"
+
+[[file]]
+path = "vendors/wago/drawings/750-475.svg"
+sha256 = "7df474db731384ec39f542aeb5c6098a01b5442319753438144cea97d16667c2"
+
+[[file]]
+path = "vendors/wago/drawings/750-476.svg"
+sha256 = "7df474db731384ec39f542aeb5c6098a01b5442319753438144cea97d16667c2"
+
+[[file]]
+path = "vendors/wago/drawings/750-477.svg"
+sha256 = "7df474db731384ec39f542aeb5c6098a01b5442319753438144cea97d16667c2"
+
+[[file]]
+path = "vendors/wago/drawings/750-478.svg"
+sha256 = "7df474db731384ec39f542aeb5c6098a01b5442319753438144cea97d16667c2"
+
+[[file]]
+path = "vendors/wago/drawings/750-479.svg"
+sha256 = "7df474db731384ec39f542aeb5c6098a01b5442319753438144cea97d16667c2"
+
+[[file]]
+path = "vendors/wago/drawings/750-480.svg"
+sha256 = "7df474db731384ec39f542aeb5c6098a01b5442319753438144cea97d16667c2"
+
+[[file]]
+path = "vendors/wago/drawings/750-481.svg"
+sha256 = "7df474db731384ec39f542aeb5c6098a01b5442319753438144cea97d16667c2"
+
+[[file]]
+path = "vendors/wago/drawings/750-483.svg"
+sha256 = "7df474db731384ec39f542aeb5c6098a01b5442319753438144cea97d16667c2"
+
+[[file]]
+path = "vendors/wago/drawings/750-485.svg"
+sha256 = "7df474db731384ec39f542aeb5c6098a01b5442319753438144cea97d16667c2"
+
+[[file]]
+path = "vendors/wago/drawings/750-487.svg"
+sha256 = "7df474db731384ec39f542aeb5c6098a01b5442319753438144cea97d16667c2"
+
+[[file]]
+path = "vendors/wago/drawings/750-492.svg"
+sha256 = "7df474db731384ec39f542aeb5c6098a01b5442319753438144cea97d16667c2"
+
+[[file]]
+path = "vendors/wago/drawings/750-495.svg"
+sha256 = "60fa2720f5c820a9c371346dba7faa402f7d4a4026595c26751e4dd987f1056a"
+
+[[file]]
+path = "vendors/wago/drawings/750-496.svg"
+sha256 = "1f86f360c7a6bda6d27cd7771755adc255b5deefe02f4d331e918a4e117630e7"
+
+[[file]]
+path = "vendors/wago/drawings/750-497.svg"
+sha256 = "1f86f360c7a6bda6d27cd7771755adc255b5deefe02f4d331e918a4e117630e7"
+
+[[file]]
+path = "vendors/wago/drawings/750-501.svg"
+sha256 = "2887caa5bd18c1a5b06fbc8fa4efde1c76fdd7efe1808d32e6b5a1e8895a36b3"
+
+[[file]]
+path = "vendors/wago/drawings/750-502.svg"
+sha256 = "2887caa5bd18c1a5b06fbc8fa4efde1c76fdd7efe1808d32e6b5a1e8895a36b3"
+
+[[file]]
+path = "vendors/wago/drawings/750-504.svg"
+sha256 = "461920c4d6485183e57103a50cc1f52542af380ad143cd86b0dd39476eb74b00"
+
+[[file]]
+path = "vendors/wago/drawings/750-507.svg"
+sha256 = "2887caa5bd18c1a5b06fbc8fa4efde1c76fdd7efe1808d32e6b5a1e8895a36b3"
+
+[[file]]
+path = "vendors/wago/drawings/750-508.svg"
+sha256 = "2887caa5bd18c1a5b06fbc8fa4efde1c76fdd7efe1808d32e6b5a1e8895a36b3"
+
+[[file]]
+path = "vendors/wago/drawings/750-509.svg"
+sha256 = "2887caa5bd18c1a5b06fbc8fa4efde1c76fdd7efe1808d32e6b5a1e8895a36b3"
+
+[[file]]
+path = "vendors/wago/drawings/750-512.svg"
+sha256 = "2887caa5bd18c1a5b06fbc8fa4efde1c76fdd7efe1808d32e6b5a1e8895a36b3"
+
+[[file]]
+path = "vendors/wago/drawings/750-513.svg"
+sha256 = "2887caa5bd18c1a5b06fbc8fa4efde1c76fdd7efe1808d32e6b5a1e8895a36b3"
+
+[[file]]
+path = "vendors/wago/drawings/750-514.svg"
+sha256 = "2887caa5bd18c1a5b06fbc8fa4efde1c76fdd7efe1808d32e6b5a1e8895a36b3"
+
+[[file]]
+path = "vendors/wago/drawings/750-516.svg"
+sha256 = "461920c4d6485183e57103a50cc1f52542af380ad143cd86b0dd39476eb74b00"
+
+[[file]]
+path = "vendors/wago/drawings/750-517.svg"
+sha256 = "2887caa5bd18c1a5b06fbc8fa4efde1c76fdd7efe1808d32e6b5a1e8895a36b3"
+
+[[file]]
+path = "vendors/wago/drawings/750-519.svg"
+sha256 = "461920c4d6485183e57103a50cc1f52542af380ad143cd86b0dd39476eb74b00"
+
+[[file]]
+path = "vendors/wago/drawings/750-530.svg"
+sha256 = "b9e95ba95839a10e89dfdb7ce342203676feecea3a3f45682af90d6d59fa1040"
+
+[[file]]
+path = "vendors/wago/drawings/750-531.svg"
+sha256 = "461920c4d6485183e57103a50cc1f52542af380ad143cd86b0dd39476eb74b00"
+
+[[file]]
+path = "vendors/wago/drawings/750-532.svg"
+sha256 = "461920c4d6485183e57103a50cc1f52542af380ad143cd86b0dd39476eb74b00"
+
+[[file]]
+path = "vendors/wago/drawings/750-536.svg"
+sha256 = "b9e95ba95839a10e89dfdb7ce342203676feecea3a3f45682af90d6d59fa1040"
+
+[[file]]
+path = "vendors/wago/drawings/750-537.svg"
+sha256 = "b9e95ba95839a10e89dfdb7ce342203676feecea3a3f45682af90d6d59fa1040"
+
+[[file]]
+path = "vendors/wago/drawings/750-550.svg"
+sha256 = "53a0245d2d37212702884b397cef3ee8a0b79b6b7292ecedc0ac07c9f4270b60"
+
+[[file]]
+path = "vendors/wago/drawings/750-552.svg"
+sha256 = "53a0245d2d37212702884b397cef3ee8a0b79b6b7292ecedc0ac07c9f4270b60"
+
+[[file]]
+path = "vendors/wago/drawings/750-553.svg"
+sha256 = "63bff7d80946212e7451a30b5bcf8aac8692d4764b4f183abbfbaec0d7df1798"
+
+[[file]]
+path = "vendors/wago/drawings/750-554.svg"
+sha256 = "53a0245d2d37212702884b397cef3ee8a0b79b6b7292ecedc0ac07c9f4270b60"
+
+[[file]]
+path = "vendors/wago/drawings/750-555.svg"
+sha256 = "63bff7d80946212e7451a30b5bcf8aac8692d4764b4f183abbfbaec0d7df1798"
+
+[[file]]
+path = "vendors/wago/drawings/750-556.svg"
+sha256 = "53a0245d2d37212702884b397cef3ee8a0b79b6b7292ecedc0ac07c9f4270b60"
+
+[[file]]
+path = "vendors/wago/drawings/750-557.svg"
+sha256 = "63bff7d80946212e7451a30b5bcf8aac8692d4764b4f183abbfbaec0d7df1798"
+
+[[file]]
+path = "vendors/wago/drawings/750-559.svg"
+sha256 = "63bff7d80946212e7451a30b5bcf8aac8692d4764b4f183abbfbaec0d7df1798"
+
+[[file]]
+path = "vendors/wago/drawings/750-560.svg"
+sha256 = "53a0245d2d37212702884b397cef3ee8a0b79b6b7292ecedc0ac07c9f4270b60"
+
+[[file]]
+path = "vendors/wago/drawings/750-562.svg"
+sha256 = "53a0245d2d37212702884b397cef3ee8a0b79b6b7292ecedc0ac07c9f4270b60"
+
+[[file]]
+path = "vendors/wago/drawings/750-563.svg"
+sha256 = "53a0245d2d37212702884b397cef3ee8a0b79b6b7292ecedc0ac07c9f4270b60"
+
+[[file]]
+path = "vendors/wago/drawings/750-585.svg"
+sha256 = "53a0245d2d37212702884b397cef3ee8a0b79b6b7292ecedc0ac07c9f4270b60"
+
+[[file]]
+path = "vendors/wago/drawings/750-643.svg"
+sha256 = "60fa2720f5c820a9c371346dba7faa402f7d4a4026595c26751e4dd987f1056a"
+
+[[file]]
+path = "vendors/wago/drawings/750-652.svg"
+sha256 = "6eade80bd89bac97a6636640dd3421b9764d5a08181a67f712f0e148b0c8a929"
+
+[[file]]
+path = "vendors/wago/drawings/750-8212.svg"
+sha256 = "50d01af736a9c1fab3721520b15430c0a209d2560304af0c7268ec3f748b3b47"
+
+[[file]]
+path = "vendors/wago/drawings/753-1646.svg"
+sha256 = "60fa2720f5c820a9c371346dba7faa402f7d4a4026595c26751e4dd987f1056a"
+
+[[file]]
+path = "vendors/wago/drawings/753-646.svg"
+sha256 = "60fa2720f5c820a9c371346dba7faa402f7d4a4026595c26751e4dd987f1056a"
+
+[[file]]
+path = "vendors/wago/drawings/753-647.svg"
+sha256 = "60fa2720f5c820a9c371346dba7faa402f7d4a4026595c26751e4dd987f1056a"
+
+[[file]]
+path = "vendors/weidmuller/vendor.toml"
+sha256 = "73a07f92185b2b2a0691a7f42e847aab93d07d815fdac5e633ddd7edd0e30147"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-15AI-U-16-DIAG.toml"
+sha256 = "c167c71021d437d8766c0522663d0aed951fa30e4ce26074b469ad99437f63a3"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-16DI-N-PLC-INT.toml"
+sha256 = "c26b7aad2a191d82776500daf27652a2a3cc2171b927e154e0dc7c058d087685"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-16DI-N.toml"
+sha256 = "8990992c53843d77b4d8681abe16cb62c243647d648939d5b7c599541b93f03f"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-16DI-P-PLC-INT.toml"
+sha256 = "9e2578e5fad07e81dcd6578422bd7347effc0c40b38c4cfccef13cfb321a201b"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-16DI-P.toml"
+sha256 = "744f89ff479f5e7b4b9775cd400ee9410d2df3907c91ea884896ea6cf3015ab7"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-16DO-N-PLC-INT.toml"
+sha256 = "d117a4c5214fb6afa2f29e321d2d86627d5202b220dcbcf0711da3cd466f7d17"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-16DO-N.toml"
+sha256 = "e428502a198ab448940e8d50456811b7b99d6803fcc3e9700b7daae58bafdef9"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-16DO-P-PLC-INT.toml"
+sha256 = "298cfce75f92765ee90caea42a933869c570619b607bf8c7b9da7bde47015317"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-16DO-P.toml"
+sha256 = "6b6ad9d3909b3355bc2c8efd6506af676619a8f2e84103dba40a8e0a88f26898"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-1CNT-100-1DO.toml"
+sha256 = "a98cee39ebad3c3d4e5f090b1226f6180b337ef3bfa9f5a93019c7f8e01903bd"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-1CNT-500.toml"
+sha256 = "b5ec2c06d076a045cd1eb93f0deb228d7912d7e953dddbbc87fb5cf3dbba9bf8"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-1COM-232-485-422-V2.toml"
+sha256 = "02585c328df470be743bb43cd8c0429214e3c1cadc68e907b2d3e54cc901a4cd"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-1COM-232-485-422.toml"
+sha256 = "51f170301bfb42dbb3f767c490679c330a15194350ae792ddc797515a5c8f362"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-1SM-50W-6DI2DO-P.toml"
+sha256 = "5c38322757148660ea43ecbcdf88972500a1f4857e2ef57ed49bc3b5272b0e1a"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-1SSI.toml"
+sha256 = "090cb5276b0be2974d90dce8edfda1fb0615d4907a3e7e83822f1f7f1dff5642"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-2AI-SG-24-DIAG.toml"
+sha256 = "26ee86824a9ab5f8ee698e7a1a65a0e6ddb3956e6e9bcd50922e53a9420fdf8f"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-2AI-UI-16-DIAG.toml"
+sha256 = "6ed55386c35c79683b16a8497ba8e71258519a5b54859fb7d913acc6adbf4763"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-2AI-UI-16.toml"
+sha256 = "4a0e344140f107accba21db5531ce23151ad2ed5c0e08dde9a8e3720b189f79d"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-2AO-UI-16-DIAG.toml"
+sha256 = "13d6009c08f13132f3f40b388c390493afb6efe7638f8477f8348134b96c9965"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-2AO-UI-16.toml"
+sha256 = "69dbdfa628e2dc82922c868ebaff0c39d378eff71f1fd19c20734b5de2e0d2df"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-2AO-UI-ISO-16-DIAG.toml"
+sha256 = "8d7a9cdba8837436e24c7262161be6c1ccd9b0fb7093279b9e10c58cf329a8b8"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-2CNT-100.toml"
+sha256 = "c727ac3c4035d371e5cd86b2572825e5df9a22700401e530db1042d7074f92cc"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-2FCNT-100.toml"
+sha256 = "75dc2742ab8bbd0e0e7029297b8561f5c8db2c3e88155dd82f9cb90cb209e5ed"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-2PWM-I-2.5A-2DI-P.toml"
+sha256 = "3b9414a7f4ddb47df89017c610ba967967c1d1bb74d4ce4f2333a47d333db9ac"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-2PWM-PN-0.5A-V2.toml"
+sha256 = "2b3b9da5a580d1cb8e6ab94d37a6bbec118c1253d1b467d57658bdb1c7203bad"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-2PWM-PN-0.5A.toml"
+sha256 = "d82b1b282e9cba4a8be0a7c776cbe4e5057ee8d05b5c83bc6b1bfff98af72e3b"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-2PWM-PN-2A-V2.toml"
+sha256 = "c947dd9c1fbb834f4e077b1a27488ab79bd3b9677128376210f6554ed14a0ef3"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-2PWM-PN-2A.toml"
+sha256 = "fbfaa9329e6814bedd0498243105f46c508eba34884bba1ac7d05b712b308779"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-3EM-230V-AC.toml"
+sha256 = "fae86f347835cfd076531debdc85fc693ec5a6fd11d1db8ec58bd296c886598a"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-3EM-400V-AC-333mV.toml"
+sha256 = "53ddb37503b20446cadfbc9c1beb8a7079b0f8b89e4c5cc5c29834599539f532"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-3EM-400V-AC-CT1A.toml"
+sha256 = "1678a56d5f8400fe29d262f8a94a0f1f2c7c65755f36fe7d90f9f934a2a6e75c"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-3EM-400V-AC-CT5A.toml"
+sha256 = "3e151690ae9d40af7da1ff340636b9f132f22c99aa4d9b5567412eb47cb79f69"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-3EM-400V-AC-RC.toml"
+sha256 = "0e1807984a08af5f764d9a426db0c8f0af9eaa6e8705c1c8af8a23e405f1067a"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-4AI-I-HART-16-DIAG.toml"
+sha256 = "c2ea3a2ee7b311a8c1f06e5581a9755aff3a4c39f53d1640813478292550316e"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-4AI-I-HART-ISO-16.toml"
+sha256 = "bfa426891c995dc69ca22b51fe67dfcf5dc931985e17c6228aa7a2e831f7a761"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-4AI-R-HS-16-DIAG.toml"
+sha256 = "80412d3f2a7e6a1e87e4c7271d63921ab6d311351e2b42d8c85f9918379c28c7"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-4AI-RTD-DIAG.toml"
+sha256 = "27209d0c883974123c455be143b65a8c01fb789195e45bca28032f1edc9b898d"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-4AI-RTD-HP-DIAG.toml"
+sha256 = "8f53b83533d81cf5b71d08515f62583af0e6c94f31168592c720285a46dd1d27"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-4AI-TC-CJT-DIAG.toml"
+sha256 = "326107c21afa8cf0341445807f4fcbf58abe95fe60d4e5fa529599bb2319d119"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-4AI-TC-DIAG.toml"
+sha256 = "1c7db4b574c9f5f7b016d30a4a91c541312f84a160e9e37fa28a33d17767d454"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-4AI-UI-12.toml"
+sha256 = "46a12c17500b74c64848a2b7ced36cbe4933abb5bd3279b3e780d08e4e1b83e7"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-4AI-UI-16-DIAG-HD.toml"
+sha256 = "ae7442929fca28aa5dc1eb5a933225e8597252fdb0cf06b7bc60722da86eec57"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-4AI-UI-16-DIAG.toml"
+sha256 = "ad484bb53af28e29bbe88f84656b5748bf13a9f23c8a6f1d06c8a5fa81dcc8ef"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-4AI-UI-16-HD.toml"
+sha256 = "91083edfb2c6a27225e7361229ce80a6a7e80393a727d4b5b2c3646092e69b7a"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-4AI-UI-16.toml"
+sha256 = "c9830eecea02da47efe272077eb6c4a51d0d36902d4237d7ce43750d01f4ce7e"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-4AI-UI-DIF-16-DIAG.toml"
+sha256 = "00a6c4be9ce44eefea58173e2427eddd9929cdc4f522e9de36b2bcf1acd34c9d"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-4AI-UI-DIF-32-DIAG.toml"
+sha256 = "bbab17c008ed2e0284db144823c077a90e11ff38b51b3ed8194559d105678909"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-4AI-UI-ISO-16-DIAG.toml"
+sha256 = "eadd29bfe39f7ed6ec84ddb97b88472ac17e4ad5dcaf1f9c3afaa9da8e6441c3"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-4AO-UI-16-DIAG-HD.toml"
+sha256 = "b545947cec47a6b1add9f9a9a99a301869d0202c4997021e08f85b158680f2b6"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-4AO-UI-16-DIAG.toml"
+sha256 = "b55408be102eb2ab1d8eb4a864276480c3fee54bfa460fa752af52c7ff399884"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-4AO-UI-16-HD.toml"
+sha256 = "a94277028ce34bd62067639ef8468013357ec0fcc62558530632da679742418b"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-4AO-UI-16.toml"
+sha256 = "e325f0021d91b4a270ab78f89a6f5bfedfec015e19abae996684bc0ab7f434e8"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-4DI-2W-230V-AC.toml"
+sha256 = "ca0f89b096e4c17e4173c5ade68e387f493984f952470075653236ea25a40925"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-4DI-N.toml"
+sha256 = "a21e0e85c76ab84884678a6d97b76c07e964df3f475b04fb7c92f09ca67030ca"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-4DI-P-3W.toml"
+sha256 = "dadf5859b6f2c09536e673cc819510aa0ae0caa12bc72f803b668ba745ebb7fe"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-4DI-P.toml"
+sha256 = "0968160edd0c8706bd8667eb0165d5a946462119e39aafd2db826fc79c9cd199"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-4DO-ISO-4A.toml"
+sha256 = "aeff9df8644b691f6bdc5a5fddc597f0a5999b1fb1232cace68fb749b229ec91"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-4DO-N-2A.toml"
+sha256 = "e5b9141c2e9c67875a55de340d6a8137ead76ab464b52a6ef36ce83f08118af3"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-4DO-N.toml"
+sha256 = "5f3e1a3be425bd83bff4e109954224182effa4af3a964cf8738fcd8496fb382a"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-4DO-P-2A.toml"
+sha256 = "37d6af736b18c8bd83271fdf6f11b1e9bf8d037be27013c5739d5c38224e0fd0"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-4DO-P.toml"
+sha256 = "bae72e9f93802eb9340200a63c203df2c32cb29c2c962b9f5fb5d0f74ac09fe1"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-4DO-PN-2A.toml"
+sha256 = "34642a6346b68062ae932a8b2367e86d191a02bc05f3b9e9e1a5ae00f859b9d9"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-4RO-CO-255.toml"
+sha256 = "1fc77c0868d468370e216678f067325310a6aa62933871dd1ce2e5fb198918b6"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-4RO-SSR-255.toml"
+sha256 = "34014015d6ecbed36da1fb677579f157af12fefcfb6e9e34dcd1e267c58dc3e9"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-8AI-I-16-DIAG-HD.toml"
+sha256 = "0a2af2092eb9f87a15b793d92fdb84d97c20c401581830ddad063d2abe11ab51"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-8AI-I-16-DIAG.toml"
+sha256 = "eb5a4d189762c6db1a31f68561bb0d6cd261edb3b3fba0dcd035429e8997657b"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-8AI-I-16-HD.toml"
+sha256 = "216af89fd1e72a1a9dd25afcdeab5f0acb3be8f293133c96dee880e39ae2577c"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-8AI-I-PLC-INT.toml"
+sha256 = "8f1cac223a7ba8fce17de82d03822bb24e3d45d0a52ca82bc96a2567a392deef"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-8AI-RTD-DIAG-2W.toml"
+sha256 = "8f08a0051ee89c752de325d01cc760247dd367be8a7eb0d41bbb39763acff8ed"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-8DI-ISO-2W.toml"
+sha256 = "702288c346798c11c7c1c64937f826a9411f4b82c5fe5ab3de127a1e2ddc62c2"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-8DI-N-3W.toml"
+sha256 = "14a6819db8d828270ea2cbf3648b87d72d97bf6094c33f50460af2577badfe35"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-8DI-P-2W.toml"
+sha256 = "12ad1df13248ad751cc0627f672bbd280439361cc815a00c847d82fc37aac999"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-8DI-P-3W-HD.toml"
+sha256 = "c531d82172ce7908feb4a3d07ac1c84b47844f73309d6533818758d7a9025479"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-8DI-P-3W.toml"
+sha256 = "82b025a48816b0ce5e84405fd082c2d96a63ac83242c008bbaa240745e4e6627"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-8DIO-P-3W-DIAG.toml"
+sha256 = "28959200d8e6899fde85aa7fa9cf57e156a1540ee8af7dcb2dafdb1d2855e33b"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-8DO-N.toml"
+sha256 = "c874ed67ae83f9afb46ae18526b5e690f6cdc68b66960661c964aafa2d7174ee"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-8DO-P-2W-HD.toml"
+sha256 = "a513deb89ec88523f21ba3f40a08a9e6a48a298bc3fbcaa3a0c4a6a94425bc30"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-8DO-P.toml"
+sha256 = "537c0e1a43cff104a73a6a351c7dc11d9375dda8649012d83ccf85e3b5f063fe"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-FBC-MOD-TCP-V2.toml"
+sha256 = "d28a9de19ef202590f5a2d5420f01c8fe740e006af00b9993bace017eb23dbdc"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-FBC-MOD-TCP.toml"
+sha256 = "492b6f763ac9a65a8704037818d593fcd5f57119825a775c5a965889eef912c2"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-PF-O-1DI-SIL.toml"
+sha256 = "65ebb63f1edcd638bd787b03bade94040e7b247cf4919c92d6c8c0c0a931a939"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-PF-O-2DI-DELAY-SIL.toml"
+sha256 = "982ec42a9f9722dcf7f20f1699f6d17580c6eab3b3d5de5f5d7f07e4142c0da0"
+
+[[file]]
+path = "vendors/weidmuller/devices/UR20-PF-O-2DI-SIL.toml"
+sha256 = "1206774fc749617556313543e094bb3ddf32b166547fd3a0eebb00562225f028"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-15AI-U-16-DIAG.svg"
+sha256 = "60fa2720f5c820a9c371346dba7faa402f7d4a4026595c26751e4dd987f1056a"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-16DI-N-PLC-INT.svg"
+sha256 = "82773f6a0e6cb856129c92027a91c28f5379242c7d63a17948f563949c9c053b"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-16DI-N.svg"
+sha256 = "82773f6a0e6cb856129c92027a91c28f5379242c7d63a17948f563949c9c053b"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-16DI-P-PLC-INT.svg"
+sha256 = "82773f6a0e6cb856129c92027a91c28f5379242c7d63a17948f563949c9c053b"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-16DI-P.svg"
+sha256 = "82773f6a0e6cb856129c92027a91c28f5379242c7d63a17948f563949c9c053b"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-16DO-N-PLC-INT.svg"
+sha256 = "f29bf4a626fb0f712ada2fb809d5bcc884a16b9e2a92ffa2d547bb7ddffe445d"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-16DO-N.svg"
+sha256 = "f29bf4a626fb0f712ada2fb809d5bcc884a16b9e2a92ffa2d547bb7ddffe445d"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-16DO-P-PLC-INT.svg"
+sha256 = "f29bf4a626fb0f712ada2fb809d5bcc884a16b9e2a92ffa2d547bb7ddffe445d"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-16DO-P.svg"
+sha256 = "f29bf4a626fb0f712ada2fb809d5bcc884a16b9e2a92ffa2d547bb7ddffe445d"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-1CNT-100-1DO.svg"
+sha256 = "60fa2720f5c820a9c371346dba7faa402f7d4a4026595c26751e4dd987f1056a"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-1CNT-500.svg"
+sha256 = "60fa2720f5c820a9c371346dba7faa402f7d4a4026595c26751e4dd987f1056a"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-1COM-232-485-422-V2.svg"
+sha256 = "60fa2720f5c820a9c371346dba7faa402f7d4a4026595c26751e4dd987f1056a"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-1COM-232-485-422.svg"
+sha256 = "60fa2720f5c820a9c371346dba7faa402f7d4a4026595c26751e4dd987f1056a"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-1SM-50W-6DI2DO-P.svg"
+sha256 = "60fa2720f5c820a9c371346dba7faa402f7d4a4026595c26751e4dd987f1056a"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-1SSI.svg"
+sha256 = "60fa2720f5c820a9c371346dba7faa402f7d4a4026595c26751e4dd987f1056a"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-2AI-SG-24-DIAG.svg"
+sha256 = "60fa2720f5c820a9c371346dba7faa402f7d4a4026595c26751e4dd987f1056a"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-2AI-UI-16-DIAG.svg"
+sha256 = "7df474db731384ec39f542aeb5c6098a01b5442319753438144cea97d16667c2"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-2AI-UI-16.svg"
+sha256 = "7df474db731384ec39f542aeb5c6098a01b5442319753438144cea97d16667c2"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-2AO-UI-16-DIAG.svg"
+sha256 = "53a0245d2d37212702884b397cef3ee8a0b79b6b7292ecedc0ac07c9f4270b60"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-2AO-UI-16.svg"
+sha256 = "53a0245d2d37212702884b397cef3ee8a0b79b6b7292ecedc0ac07c9f4270b60"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-2AO-UI-ISO-16-DIAG.svg"
+sha256 = "53a0245d2d37212702884b397cef3ee8a0b79b6b7292ecedc0ac07c9f4270b60"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-2CNT-100.svg"
+sha256 = "60fa2720f5c820a9c371346dba7faa402f7d4a4026595c26751e4dd987f1056a"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-2FCNT-100.svg"
+sha256 = "60fa2720f5c820a9c371346dba7faa402f7d4a4026595c26751e4dd987f1056a"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-2PWM-I-2.5A-2DI-P.svg"
+sha256 = "60fa2720f5c820a9c371346dba7faa402f7d4a4026595c26751e4dd987f1056a"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-2PWM-PN-0.5A-V2.svg"
+sha256 = "60fa2720f5c820a9c371346dba7faa402f7d4a4026595c26751e4dd987f1056a"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-2PWM-PN-0.5A.svg"
+sha256 = "60fa2720f5c820a9c371346dba7faa402f7d4a4026595c26751e4dd987f1056a"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-2PWM-PN-2A-V2.svg"
+sha256 = "60fa2720f5c820a9c371346dba7faa402f7d4a4026595c26751e4dd987f1056a"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-2PWM-PN-2A.svg"
+sha256 = "60fa2720f5c820a9c371346dba7faa402f7d4a4026595c26751e4dd987f1056a"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-3EM-230V-AC.svg"
+sha256 = "60fa2720f5c820a9c371346dba7faa402f7d4a4026595c26751e4dd987f1056a"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-3EM-400V-AC-333mV.svg"
+sha256 = "60fa2720f5c820a9c371346dba7faa402f7d4a4026595c26751e4dd987f1056a"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-3EM-400V-AC-CT1A.svg"
+sha256 = "60fa2720f5c820a9c371346dba7faa402f7d4a4026595c26751e4dd987f1056a"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-3EM-400V-AC-CT5A.svg"
+sha256 = "60fa2720f5c820a9c371346dba7faa402f7d4a4026595c26751e4dd987f1056a"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-3EM-400V-AC-RC.svg"
+sha256 = "60fa2720f5c820a9c371346dba7faa402f7d4a4026595c26751e4dd987f1056a"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-4AI-I-HART-16-DIAG.svg"
+sha256 = "60fa2720f5c820a9c371346dba7faa402f7d4a4026595c26751e4dd987f1056a"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-4AI-I-HART-ISO-16.svg"
+sha256 = "60fa2720f5c820a9c371346dba7faa402f7d4a4026595c26751e4dd987f1056a"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-4AI-R-HS-16-DIAG.svg"
+sha256 = "374e6e66fd73a4291c1f5b7eb44ab21976e2084a5034734dd0156d6cde03e854"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-4AI-RTD-DIAG.svg"
+sha256 = "374e6e66fd73a4291c1f5b7eb44ab21976e2084a5034734dd0156d6cde03e854"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-4AI-RTD-HP-DIAG.svg"
+sha256 = "374e6e66fd73a4291c1f5b7eb44ab21976e2084a5034734dd0156d6cde03e854"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-4AI-TC-CJT-DIAG.svg"
+sha256 = "60fa2720f5c820a9c371346dba7faa402f7d4a4026595c26751e4dd987f1056a"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-4AI-TC-DIAG.svg"
+sha256 = "374e6e66fd73a4291c1f5b7eb44ab21976e2084a5034734dd0156d6cde03e854"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-4AI-UI-12.svg"
+sha256 = "374e6e66fd73a4291c1f5b7eb44ab21976e2084a5034734dd0156d6cde03e854"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-4AI-UI-16-DIAG-HD.svg"
+sha256 = "374e6e66fd73a4291c1f5b7eb44ab21976e2084a5034734dd0156d6cde03e854"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-4AI-UI-16-DIAG.svg"
+sha256 = "374e6e66fd73a4291c1f5b7eb44ab21976e2084a5034734dd0156d6cde03e854"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-4AI-UI-16-HD.svg"
+sha256 = "374e6e66fd73a4291c1f5b7eb44ab21976e2084a5034734dd0156d6cde03e854"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-4AI-UI-16.svg"
+sha256 = "374e6e66fd73a4291c1f5b7eb44ab21976e2084a5034734dd0156d6cde03e854"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-4AI-UI-DIF-16-DIAG.svg"
+sha256 = "374e6e66fd73a4291c1f5b7eb44ab21976e2084a5034734dd0156d6cde03e854"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-4AI-UI-DIF-32-DIAG.svg"
+sha256 = "60fa2720f5c820a9c371346dba7faa402f7d4a4026595c26751e4dd987f1056a"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-4AI-UI-ISO-16-DIAG.svg"
+sha256 = "374e6e66fd73a4291c1f5b7eb44ab21976e2084a5034734dd0156d6cde03e854"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-4AO-UI-16-DIAG-HD.svg"
+sha256 = "63bff7d80946212e7451a30b5bcf8aac8692d4764b4f183abbfbaec0d7df1798"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-4AO-UI-16-DIAG.svg"
+sha256 = "63bff7d80946212e7451a30b5bcf8aac8692d4764b4f183abbfbaec0d7df1798"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-4AO-UI-16-HD.svg"
+sha256 = "63bff7d80946212e7451a30b5bcf8aac8692d4764b4f183abbfbaec0d7df1798"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-4AO-UI-16.svg"
+sha256 = "63bff7d80946212e7451a30b5bcf8aac8692d4764b4f183abbfbaec0d7df1798"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-4DI-2W-230V-AC.svg"
+sha256 = "5b5ef9d18af85462b22d9263199dffa93f9300e712845a251d098ca4440eba91"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-4DI-N.svg"
+sha256 = "5b5ef9d18af85462b22d9263199dffa93f9300e712845a251d098ca4440eba91"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-4DI-P-3W.svg"
+sha256 = "5b5ef9d18af85462b22d9263199dffa93f9300e712845a251d098ca4440eba91"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-4DI-P.svg"
+sha256 = "5b5ef9d18af85462b22d9263199dffa93f9300e712845a251d098ca4440eba91"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-4DO-ISO-4A.svg"
+sha256 = "461920c4d6485183e57103a50cc1f52542af380ad143cd86b0dd39476eb74b00"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-4DO-N-2A.svg"
+sha256 = "461920c4d6485183e57103a50cc1f52542af380ad143cd86b0dd39476eb74b00"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-4DO-N.svg"
+sha256 = "461920c4d6485183e57103a50cc1f52542af380ad143cd86b0dd39476eb74b00"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-4DO-P-2A.svg"
+sha256 = "461920c4d6485183e57103a50cc1f52542af380ad143cd86b0dd39476eb74b00"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-4DO-P.svg"
+sha256 = "461920c4d6485183e57103a50cc1f52542af380ad143cd86b0dd39476eb74b00"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-4DO-PN-2A.svg"
+sha256 = "461920c4d6485183e57103a50cc1f52542af380ad143cd86b0dd39476eb74b00"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-4RO-CO-255.svg"
+sha256 = "461920c4d6485183e57103a50cc1f52542af380ad143cd86b0dd39476eb74b00"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-4RO-SSR-255.svg"
+sha256 = "461920c4d6485183e57103a50cc1f52542af380ad143cd86b0dd39476eb74b00"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-8AI-I-16-DIAG-HD.svg"
+sha256 = "1f86f360c7a6bda6d27cd7771755adc255b5deefe02f4d331e918a4e117630e7"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-8AI-I-16-DIAG.svg"
+sha256 = "1f86f360c7a6bda6d27cd7771755adc255b5deefe02f4d331e918a4e117630e7"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-8AI-I-16-HD.svg"
+sha256 = "1f86f360c7a6bda6d27cd7771755adc255b5deefe02f4d331e918a4e117630e7"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-8AI-I-PLC-INT.svg"
+sha256 = "1f86f360c7a6bda6d27cd7771755adc255b5deefe02f4d331e918a4e117630e7"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-8AI-RTD-DIAG-2W.svg"
+sha256 = "1f86f360c7a6bda6d27cd7771755adc255b5deefe02f4d331e918a4e117630e7"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-8DI-ISO-2W.svg"
+sha256 = "0b1e4860c9f0fa205a9446727dad79b37abaf913597c0dd00a14e442a132cb31"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-8DI-N-3W.svg"
+sha256 = "0b1e4860c9f0fa205a9446727dad79b37abaf913597c0dd00a14e442a132cb31"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-8DI-P-2W.svg"
+sha256 = "0b1e4860c9f0fa205a9446727dad79b37abaf913597c0dd00a14e442a132cb31"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-8DI-P-3W-HD.svg"
+sha256 = "0b1e4860c9f0fa205a9446727dad79b37abaf913597c0dd00a14e442a132cb31"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-8DI-P-3W.svg"
+sha256 = "0b1e4860c9f0fa205a9446727dad79b37abaf913597c0dd00a14e442a132cb31"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-8DIO-P-3W-DIAG.svg"
+sha256 = "b9e95ba95839a10e89dfdb7ce342203676feecea3a3f45682af90d6d59fa1040"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-8DO-N.svg"
+sha256 = "b9e95ba95839a10e89dfdb7ce342203676feecea3a3f45682af90d6d59fa1040"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-8DO-P-2W-HD.svg"
+sha256 = "b9e95ba95839a10e89dfdb7ce342203676feecea3a3f45682af90d6d59fa1040"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-8DO-P.svg"
+sha256 = "b9e95ba95839a10e89dfdb7ce342203676feecea3a3f45682af90d6d59fa1040"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-FBC-MOD-TCP-V2.svg"
+sha256 = "50d01af736a9c1fab3721520b15430c0a209d2560304af0c7268ec3f748b3b47"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-FBC-MOD-TCP.svg"
+sha256 = "50d01af736a9c1fab3721520b15430c0a209d2560304af0c7268ec3f748b3b47"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-PF-O-1DI-SIL.svg"
+sha256 = "60fa2720f5c820a9c371346dba7faa402f7d4a4026595c26751e4dd987f1056a"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-PF-O-2DI-DELAY-SIL.svg"
+sha256 = "60fa2720f5c820a9c371346dba7faa402f7d4a4026595c26751e4dd987f1056a"
+
+[[file]]
+path = "vendors/weidmuller/drawings/UR20-PF-O-2DI-SIL.svg"
+sha256 = "60fa2720f5c820a9c371346dba7faa402f7d4a4026595c26751e4dd987f1056a"

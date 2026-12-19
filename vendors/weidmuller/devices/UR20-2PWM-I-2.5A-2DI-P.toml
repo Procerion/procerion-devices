@@ -1,0 +1,21 @@
+article = "UR20-2PWM-I-2.5A-2DI-P"
+name = "2 PWM current outputs 2.5 A, 2 DI"
+category = "io-module"
+source = "Weidmüller manual u-remote 1432790000/33/11.2026: data width of the I/O modules on the UR20-FBC-MOD-TCP and the overview of module IDs (annex)"
+
+[[port]]
+bus = "weidmuller-u-remote"
+role = "module"
+
+[process]
+kind = "bytes"
+input_bytes = 8
+output_bytes = 6
+
+# What the coupler lists in its current module list (0x2A00), two registers per module.
+[identity.modbus]
+module_id = 0x090A4880
+
+[description]
+nb = "2 PWM strømutganger 2,5 A, 2 DI."
+en = "2 PWM current outputs 2.5 A, 2 DI."

@@ -1,0 +1,13 @@
+id = "profinet"
+name = "PROFINET"
+kind = "fieldbus"
+
+[[link]]
+upstream = "controller"
+downstream = "device"
+
+[description]
+nb = "En IO-controller utveksler data syklisk med IO-enheter på Ethernet. Enhetene finnes og navngis med DCP og beskrives av produsentens GSDML-fil."
+en = "An IO controller exchanges data cyclically with IO devices over Ethernet. The devices are found and named with DCP and described by their maker's GSDML file."
+de = "Ein IO-Controller tauscht zyklisch Daten mit IO-Devices über Ethernet aus. Die Geräte werden mit DCP gefunden und benannt und durch die GSDML-Datei des Herstellers beschrieben."
+fr = "Un contrôleur IO échange des données de façon cyclique avec des appareils IO sur Ethernet. Les appareils sont trouvés et nommés avec DCP et décrits par le fichier GSDML du fabricant."

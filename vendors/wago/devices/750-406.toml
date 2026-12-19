@@ -1,0 +1,18 @@
+article = "750-406"
+name = "2 DI"
+category = "io-module"
+
+[[port]]
+bus = "wago-kbus"
+role = "module"
+
+[process]
+kind = "digital"
+inputs = 2
+outputs = 0
+
+[description]
+nb = "Digital inngang, 2 kanaler (én bit per kanal)."
+en = "Digital input, 2 channels (one bit per channel)."
+de = "Digitaleingang, 2 Kanäle (ein Bit pro Kanal)."
+fr = "Entrée TOR, 2 voies (un bit par voie)."

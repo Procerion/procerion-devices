@@ -1,0 +1,23 @@
+article = "KL2134"
+name = "4 DO 24 V 0.5 A"
+category = "io-module"
+source = "Beckhoff product page and Bus Terminal documentation (KL1xxx, KL2xxx, KL4xxx); process image as the BK11x0 manual's 'Process image example' (complex mapping, word alignment); module ident from ESI file Beckhoff BKxxxx MDP/BKxxxxModules.xml"
+
+[[port]]
+bus = "beckhoff-kbus"
+role = "module"
+
+[process]
+kind = "digital"
+inputs = 0
+outputs = 4
+
+# The BK1120 reports the module ident of the group (KL2xx4: 4 digital outputs), not the article.
+[identity.ethercat]
+module_ident = 0x8402
+
+[description]
+nb = "Digital utgang, 4 kanaler, 24 V DC, 0,5 A, som KL2114 med vern mot feil polaritet (én bit per kanal)."
+en = "Digital output, 4 channels, 24 V DC, 0.5 A, as the KL2114 with reverse polarity protection (one bit per channel)."
+de = "Digitalausgang, 4 Kanäle, 24 V DC, 0,5 A, wie KL2114 mit Verpolungsschutz (ein Bit pro Kanal)."
+fr = "Sortie TOR, 4 voies, 24 V DC, 0,5 A, comme la KL2114 avec protection contre l'inversion de polarité (un bit par voie)."

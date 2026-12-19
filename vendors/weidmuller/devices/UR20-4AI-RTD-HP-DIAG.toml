@@ -1,0 +1,21 @@
+article = "UR20-4AI-RTD-HP-DIAG"
+name = "4 AI resistance thermometer (RTD), high precision, diagnostics"
+category = "io-module"
+source = "Weidmüller manual u-remote 1432790000/33/11.2026: data width of the I/O modules on the UR20-FBC-MOD-TCP and the overview of module IDs (annex)"
+
+[[port]]
+bus = "weidmuller-u-remote"
+role = "module"
+
+[process]
+kind = "analog"
+inputs = 4
+outputs = 0
+
+# What the coupler lists in its current module list (0x2A00), two registers per module.
+[identity.modbus]
+module_id = 0x04081544
+
+[description]
+nb = "4 AI motstandstermometer (RTD), høy presisjon, diagnose."
+en = "4 AI resistance thermometer (RTD), high precision, diagnostics."

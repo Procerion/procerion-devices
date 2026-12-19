@@ -1,0 +1,17 @@
+id = "beckhoff-kbus"
+name = "Beckhoff K-bus"
+kind = "backplane"
+vendor = "beckhoff"
+# Behind a BK11x0 (default complex mapping, word alignment): a status/control word, the
+# non-digital terminals in slot order, then the digital bits packed in slot order.
+layout = "beckhoff-bk"
+
+[[link]]
+upstream = "head"
+downstream = "module"
+
+[description]
+nb = "Beckhoffs bakplan for busterminaler (KL, KS) bak en busskobler (BK) eller kontroller (BC, BX)."
+en = "Beckhoff's backplane for Bus Terminals (KL, KS) behind a bus coupler (BK) or controller (BC, BX)."
+de = "Beckhoffs Rückwandbus für Busklemmen (KL, KS) hinter einem Buskoppler (BK) oder Controller (BC, BX)."
+fr = "Le fond de panier Beckhoff pour les borniers de bus (KL, KS) derrière un coupleur (BK) ou un contrôleur (BC, BX)."

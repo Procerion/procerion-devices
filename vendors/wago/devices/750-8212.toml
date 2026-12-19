@@ -1,0 +1,26 @@
+article = "750-8212"
+name = "PFC200 Controller"
+category = "controller"
+source = "Procerion lab device; process image read from the K-bus by the Procerion runtime"
+
+[[port]]
+bus = "wago-kbus"
+role = "head"
+
+[[port]]
+bus = "modbus-tcp"
+role = "client"
+
+[[port]]
+bus = "profinet"
+role = "controller"
+
+[[port]]
+bus = "ethernet"
+role = "node"
+
+[description]
+nb = "WAGO PFC200-kontroller (ARM Linux) med egne K-bus-moduler. Procerion-runtimen kjører på den og kan lese 750-362-koblere over Modbus TCP."
+en = "WAGO PFC200 controller (ARM Linux) with its own K-bus modules. The Procerion runtime runs on it and can read 750-362 couplers over Modbus TCP."
+de = "WAGO PFC200-Controller (ARM Linux) mit eigenen K-Bus-Modulen. Die Procerion-Runtime läuft darauf und kann 750-362-Koppler über Modbus TCP lesen."
+fr = "Contrôleur WAGO PFC200 (ARM Linux) avec ses propres modules K-bus. Le runtime Procerion s'y exécute et peut lire des coupleurs 750-362 via Modbus TCP."

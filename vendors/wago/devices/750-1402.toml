@@ -1,0 +1,18 @@
+article = "750-1402"
+name = "16 DI"
+category = "io-module"
+
+[[port]]
+bus = "wago-kbus"
+role = "module"
+
+[process]
+kind = "digital"
+inputs = 16
+outputs = 0
+
+[description]
+nb = "Digital inngang, 16 kanaler (én bit per kanal)."
+en = "Digital input, 16 channels (one bit per channel)."
+de = "Digitaleingang, 16 Kanäle (ein Bit pro Kanal)."
+fr = "Entrée TOR, 16 voies (un bit par voie)."

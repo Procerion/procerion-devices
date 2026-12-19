@@ -1,0 +1,28 @@
+article = "EK1100"
+name = "EtherCAT Coupler"
+category = "coupler"
+source = "Beckhoff EK1100 documentation and ESI file Beckhoff EK11xx.xml"
+
+[[port]]
+bus = "ethercat"
+role = "slave"
+
+[[port]]
+bus = "beckhoff-ebus"
+role = "head"
+
+[identity.ethercat]
+vendor_id = 0x00000002
+product_code = 0x044c2c52
+
+[communication.ethercat]
+packing = "line-order"
+
+[diagnostics.ethercat]
+state = "al"
+
+[description]
+nb = "EtherCAT-kobler for EL-terminaler på E-bus. Kobleren har selv ingen prosessdata; terminalene bak den er egne EtherCAT-slaver."
+en = "EtherCAT coupler for EL terminals on the E-bus. The coupler has no process data itself; the terminals behind it are EtherCAT slaves of their own."
+de = "EtherCAT-Koppler für EL-Klemmen am E-Bus. Der Koppler hat selbst keine Prozessdaten; die Klemmen dahinter sind eigene EtherCAT-Slaves."
+fr = "Coupleur EtherCAT pour borniers EL sur l'E-bus. Le coupleur n'a pas de données process ; les borniers derrière lui sont des esclaves EtherCAT."

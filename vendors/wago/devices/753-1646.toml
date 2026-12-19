@@ -1,0 +1,20 @@
+article = "753-1646"
+name = "KNX TP Secure Interface"
+category = "io-module"
+note = "KNX module (WAGO Mailbox 2.0, not public): no Procerion block. WAGO supports 753-1646 on controllers only, not on fieldbus couplers. Use KNX over IP."
+source = "WAGO manual 753-1646 KNX TP Secure Interface"
+
+[[port]]
+bus = "wago-kbus"
+role = "module"
+
+[process]
+kind = "bytes"
+input_bytes = 24
+output_bytes = 24
+
+[description]
+nb = "KNX TP Secure-grensesnitt, etterfølgeren til 753-646. 24 byte inn og 24 byte ut. Ingen Procerion-blokk; WAGO støtter den bare på kontrollere."
+en = "KNX TP Secure interface, the successor of the 753-646. 24 bytes in and 24 bytes out. No Procerion block; WAGO supports it on controllers only."
+de = "KNX TP Secure-Schnittstelle, Nachfolger der 753-646. 24 Byte Ein- und 24 Byte Ausgang. Kein Procerion-Baustein; WAGO unterstützt sie nur an Controllern."
+fr = "Interface KNX TP Secure, successeur de la 753-646. 24 octets en entrée et 24 en sortie. Pas de bloc Procerion ; WAGO ne la prend en charge que sur les contrôleurs."

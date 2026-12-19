@@ -1,0 +1,21 @@
+article = "UR20-2AI-SG-24-DIAG"
+name = "2 AI strain gauge, 24 bit, diagnostics"
+category = "io-module"
+source = "Weidmüller manual u-remote 1432790000/33/11.2026: data width of the I/O modules on the UR20-FBC-MOD-TCP and the overview of module IDs (annex)"
+
+[[port]]
+bus = "weidmuller-u-remote"
+role = "module"
+
+[process]
+kind = "bytes"
+input_bytes = 16
+output_bytes = 16
+
+# What the coupler lists in its current module list (0x2A00), two registers per module.
+[identity.modbus]
+module_id = 0x041B356D
+
+[description]
+nb = "2 AI strekklapp, 24 bit, diagnose."
+en = "2 AI strain gauge, 24 bit, diagnostics."

@@ -1,0 +1,11 @@
+id = "ethercat"
+name = "EtherCAT"
+kind = "fieldbus"
+
+[[link]]
+upstream = "master"
+downstream = "slave"
+
+[description]
+nb = "En master styrer en linje av slaver. En EtherCAT-kobler må henge under en EtherCAT-master."
+en = "One master drives a line of slaves. An EtherCAT coupler must hang below an EtherCAT master."

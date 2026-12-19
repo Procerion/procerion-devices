@@ -1,0 +1,23 @@
+article = "EL2008"
+name = "8 DO 24 V DC, 0.5 A"
+category = "io-module"
+source = "Beckhoff product page; the identity is what the terminal reports in a scan. Typed process data objects: import Beckhoff's ESI file in Studio (own devices)."
+
+[[port]]
+bus = "beckhoff-ebus"
+role = "module"
+
+[process]
+kind = "digital"
+inputs = 0
+outputs = 8
+
+[identity.ethercat]
+vendor_id = 0x00000002
+product_code = 0x07d83052
+
+[description]
+nb = "Digital utgang, 8 kanaler, 24 V DC, 0,5 A (én bit per kanal)."
+en = "Digital output, 8 channels, 24 V DC, 0.5 A (one bit per channel)."
+de = "Digitalausgang, 8 Kanäle, 24 V DC, 0,5 A (ein Bit pro Kanal)."
+fr = "Sortie TOR, 8 voies, 24 V DC, 0,5 A (un bit par voie)."

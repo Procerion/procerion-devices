@@ -1,0 +1,23 @@
+article = "KL3062"
+name = "2 AI 0–10 V"
+category = "io-module"
+source = "Beckhoff KL3062 product page; process image as the BK11x0 manual's 'Process image example', which uses this terminal (complex mapping, word alignment); module ident from ESI file Beckhoff BKxxxx MDP/BKxxxxModules.xml"
+note = "Complex mapping (BK1120 default): per channel a control/status byte with an alignment byte, then the 16-bit value."
+
+[[port]]
+bus = "beckhoff-kbus"
+role = "module"
+
+[process]
+kind = "bytes"
+input_bytes = 8
+output_bytes = 8
+
+[identity.ethercat]
+module_ident = 0x0bf6
+
+[description]
+nb = "Analog inngang, 2 kanaler, 0–10 V, 12 bit, single-ended."
+en = "Analog input, 2 channels, 0–10 V, 12 bit, single-ended."
+de = "Analogeingang, 2 Kanäle, 0–10 V, 12 Bit, single-ended."
+fr = "Entrée analogique, 2 voies, 0–10 V, 12 bits, asymétrique."

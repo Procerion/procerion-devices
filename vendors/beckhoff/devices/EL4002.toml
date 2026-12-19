@@ -1,0 +1,23 @@
+article = "EL4002"
+name = "2 AO 0–10 V, 12 bit"
+category = "io-module"
+source = "Beckhoff product page; the identity is what the terminal reports in a scan. Typed process data objects: import Beckhoff's ESI file in Studio (own devices)."
+
+[[port]]
+bus = "beckhoff-ebus"
+role = "module"
+
+[process]
+kind = "bytes"
+input_bytes = 0
+output_bytes = 4
+
+[identity.ethercat]
+vendor_id = 0x00000002
+product_code = 0x0fa23052
+
+[description]
+nb = "Analog utgang, 2 kanaler, 0–10 V, 12 bit; ett ord per kanal."
+en = "Analog output, 2 channels, 0–10 V, 12 bit; one word per channel."
+de = "Analogausgang, 2 Kanäle, 0–10 V, 12 Bit; ein Wort je Kanal."
+fr = "Sortie analogique, 2 voies, 0–10 V, 12 bits ; un mot par voie."

@@ -1,0 +1,19 @@
+article = "750-532"
+name = "4 DO, diagnose"
+category = "io-module"
+
+[[port]]
+bus = "wago-kbus"
+role = "module"
+
+[process]
+kind = "digital"
+inputs = 4
+outputs = 4
+diagnostics = true
+
+[description]
+nb = "Digital utgang, 4 kanaler, med 4 diagnosebit i inngangsområdet."
+en = "Digital output, 4 channels, with 4 diagnostic bits in the input area."
+de = "Digitalausgang, 4 Kanäle, mit 4 Diagnosebits im Eingangsbereich."
+fr = "Sortie TOR, 4 voies, avec 4 bits de diagnostic dans la zone d'entrée."

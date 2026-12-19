@@ -1,0 +1,25 @@
+article = "753-647"
+name = "DALI Multi-Master"
+category = "io-module"
+note = "FB_DALI_EASY (libraries/wago-dali)"
+source = "WAGO manual 753-647 DALI Multi-Master, version 1.4.5"
+
+[[port]]
+bus = "wago-kbus"
+role = "module"
+
+[process]
+kind = "bytes"
+input_bytes = 24
+output_bytes = 24
+
+[block]
+fb = "FB_DALI_EASY"
+library = "wago-dali"
+inputs = ""
+
+[description]
+nb = "DALI-master for belysning. 24 byte inn og 24 byte ut; Procerion-blokken FB_DALI_EASY driver den."
+en = "DALI master for lighting. 24 bytes in and 24 bytes out; the Procerion block FB_DALI_EASY drives it."
+de = "DALI-Master für Beleuchtung. 24 Byte Ein- und 24 Byte Ausgang; der Procerion-Baustein FB_DALI_EASY steuert ihn."
+fr = "Maître DALI pour l'éclairage. 24 octets en entrée et 24 en sortie ; le bloc Procerion FB_DALI_EASY le pilote."

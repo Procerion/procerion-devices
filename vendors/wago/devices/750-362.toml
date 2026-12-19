@@ -1,0 +1,39 @@
+article = "750-362"
+name = "Fieldbus Coupler Modbus TCP; Generation 4"
+category = "coupler"
+source = "WAGO manual 750-362 FC Modbus TCP; G4 (BootP), version 1.1.1"
+max_modules = 64
+
+[[port]]
+bus = "wago-kbus"
+role = "head"
+
+[[port]]
+bus = "modbus-tcp"
+role = "server"
+
+[[port]]
+bus = "ethernet"
+role = "node"
+
+# Format 3: what the Modbus driver needs. The process image is the coupler's own, word modules
+# first in slot order, then the digital bits packed (the K-bus layout).
+[identity.modbus]
+module_list = "0x2030"
+
+[communication.modbus]
+profile = "process-image"
+inputs = { function = "input", start = 0 }
+outputs = { function = "holding", start = 0 }
+image_sizes = { analog_out_bits = "0x1022", analog_in_bits = "0x1023", digital_out_bits = "0x1024", digital_in_bits = "0x1025" }
+watchdog = { time = "0x1000", restart = "0x1003", unit_ms = 100 }
+module_list = { start = "0x2030", count = 4 }
+
+[diagnostics.modbus]
+lost = "inputs keep their last values; the coupler's watchdog turns the outputs off"
+
+[description]
+nb = "Feltbusskobler for Modbus TCP med opptil 64 I/O-moduler på K-bus. Modullisten leses fra registrene 0x2030–0x2033."
+en = "Modbus TCP fieldbus coupler with up to 64 I/O modules on the K-bus. The module list is read from registers 0x2030–0x2033."
+de = "Feldbuskoppler für Modbus TCP mit bis zu 64 I/O-Modulen am K-Bus. Die Modulliste wird aus den Registern 0x2030–0x2033 gelesen."
+fr = "Coupleur de bus de terrain Modbus TCP avec jusqu'à 64 modules d'E/S sur le K-bus. La liste des modules se lit dans les registres 0x2030–0x2033."

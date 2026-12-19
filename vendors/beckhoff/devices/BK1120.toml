@@ -1,0 +1,33 @@
+article = "BK1120"
+name = "EtherCAT Bus Coupler"
+category = "coupler"
+source = "Beckhoff BK1120 product page, BK11x0/BK1250 documentation and ESI file Beckhoff BKxxxx MDP.xml"
+max_modules = 64
+
+[[port]]
+bus = "ethercat"
+role = "slave"
+
+[[port]]
+bus = "beckhoff-kbus"
+role = "head"
+
+[identity.ethercat]
+vendor_id = 0x00000002
+product_code = 0x04602c22
+
+# The terminals behind it, as the ESI's modular device profile says: the detected module idents
+# in CoE 0xF050 (the configured ones in 0xF030), one per terminal. A complex terminal's ident is
+# its number (KL3062 = 0x0BF6); a digital one's is 0x8000 + bits << 8 + 1 for inputs, 2 for outputs.
+[communication.ethercat]
+profile = "modular"
+module_list = "0xF050"
+
+[diagnostics.ethercat]
+state = "al"
+
+[description]
+nb = "EtherCAT-kobler for KL-busklemmer på K-bus, opptil 64 klemmer (255 med K-bus-forlengelse). Prosessbildet er koblerens eget: et status-/kontrollord, så de komplekse klemmene, så de digitale bitene."
+en = "EtherCAT coupler for KL Bus Terminals on the K-bus, up to 64 terminals (255 with K-bus extension). The process image is the coupler's own: a status/control word, then the complex terminals, then the digital bits."
+de = "EtherCAT-Koppler für KL-Busklemmen am K-Bus, bis 64 Klemmen (255 mit K-Bus-Verlängerung). Das Prozessabbild gehört dem Koppler: ein Status-/Steuerwort, dann die komplexen Klemmen, dann die digitalen Bits."
+fr = "Coupleur EtherCAT pour borniers KL sur le K-bus, jusqu'à 64 borniers (255 avec l'extension K-bus). L'image process est celle du coupleur : un mot d'état/de contrôle, puis les borniers complexes, puis les bits TOR."

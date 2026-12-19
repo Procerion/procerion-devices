@@ -1,0 +1,18 @@
+article = "750-536"
+name = "8 DO"
+category = "io-module"
+
+[[port]]
+bus = "wago-kbus"
+role = "module"
+
+[process]
+kind = "digital"
+inputs = 0
+outputs = 8
+
+[description]
+nb = "Digital utgang, 8 kanaler (én bit per kanal)."
+en = "Digital output, 8 channels (one bit per channel)."
+de = "Digitalausgang, 8 Kanäle (ein Bit pro Kanal)."
+fr = "Sortie TOR, 8 voies (un bit par voie)."

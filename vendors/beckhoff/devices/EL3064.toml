@@ -1,0 +1,23 @@
+article = "EL3064"
+name = "4 AI 0–10 V, 12 bit"
+category = "io-module"
+source = "Beckhoff product page; the identity is what the terminal reports in a scan. Typed process data objects: import Beckhoff's ESI file in Studio (own devices)."
+
+[[port]]
+bus = "beckhoff-ebus"
+role = "module"
+
+[process]
+kind = "bytes"
+input_bytes = 16
+output_bytes = 0
+
+[identity.ethercat]
+vendor_id = 0x00000002
+product_code = 0x0bf83052
+
+[description]
+nb = "Analog inngang, 4 kanaler, 0–10 V, 12 bit; per kanal et statusord og verdien."
+en = "Analog input, 4 channels, 0–10 V, 12 bit; per channel a status word and the value."
+de = "Analogeingang, 4 Kanäle, 0–10 V, 12 Bit; je Kanal ein Statuswort und der Wert."
+fr = "Entrée analogique, 4 voies, 0–10 V, 12 bits ; par voie un mot d’état et la valeur."

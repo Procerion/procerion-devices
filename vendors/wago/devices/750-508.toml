@@ -1,0 +1,19 @@
+article = "750-508"
+name = "2 DO, diagnose"
+category = "io-module"
+
+[[port]]
+bus = "wago-kbus"
+role = "module"
+
+[process]
+kind = "digital"
+inputs = 2
+outputs = 2
+diagnostics = true
+
+[description]
+nb = "Digital utgang, 2 kanaler, med 2 diagnosebit i inngangsområdet."
+en = "Digital output, 2 channels, with 2 diagnostic bits in the input area."
+de = "Digitalausgang, 2 Kanäle, mit 2 Diagnosebits im Eingangsbereich."
+fr = "Sortie TOR, 2 voies, avec 2 bits de diagnostic dans la zone d'entrée."

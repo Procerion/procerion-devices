@@ -1,0 +1,20 @@
+article = "753-646"
+name = "KNX/EIB/TP1 Interface"
+category = "io-module"
+note = "KNX module (WAGO Mailbox 2.0, not public): no Procerion block. WAGO supports 753-1646 on controllers only, not on fieldbus couplers. Use KNX over IP."
+source = "WAGO manual 753-1646 KNX TP Secure Interface (the 753-646 is its predecessor)"
+
+[[port]]
+bus = "wago-kbus"
+role = "module"
+
+[process]
+kind = "bytes"
+input_bytes = 24
+output_bytes = 24
+
+[description]
+nb = "KNX/EIB/TP1-grensesnitt. 24 byte inn og 24 byte ut. Ingen Procerion-blokk; bruk KNX over IP."
+en = "KNX/EIB/TP1 interface. 24 bytes in and 24 bytes out. No Procerion block; use KNX over IP."
+de = "KNX/EIB/TP1-Schnittstelle. 24 Byte Ein- und 24 Byte Ausgang. Kein Procerion-Baustein; KNX über IP verwenden."
+fr = "Interface KNX/EIB/TP1. 24 octets en entrée et 24 en sortie. Pas de bloc Procerion ; utiliser KNX sur IP."

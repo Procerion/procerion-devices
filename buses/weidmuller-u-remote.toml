@@ -1,0 +1,14 @@
+id = "weidmuller-u-remote"
+name = "Weidmüller u-remote system bus"
+kind = "backplane"
+vendor = "weidmuller"
+
+[[link]]
+upstream = "head"
+downstream = "module"
+
+[description]
+nb = "Systembussen i u-remote mellom en UR20-kobler og modulene. Bak en Modbus TCP-kobler ligger modulene i slotrekkefølge i prosessbildet, byte for byte, en modul på to byte eller mer på et helt register."
+en = "The u-remote system bus between a UR20 coupler and its modules. Behind a Modbus TCP coupler the modules lie in slot order in the process image, byte by byte, a module of two bytes or more on a whole register."
+de = "Der Systembus von u-remote zwischen einem UR20-Koppler und seinen Modulen. Hinter einem Modbus-TCP-Koppler liegen die Module in Steckplatzreihenfolge im Prozessabbild, byteweise, ein Modul mit zwei oder mehr Bytes auf einem ganzen Register."
+fr = "Le bus système u-remote entre un coupleur UR20 et ses modules. Derrière un coupleur Modbus TCP, les modules se suivent dans l'image process dans l'ordre des emplacements, octet par octet, un module de deux octets ou plus sur un registre entier."

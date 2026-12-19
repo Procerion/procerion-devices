@@ -1,0 +1,21 @@
+article = "UR20-2FCNT-100"
+name = "2 frequency counters 100 kHz"
+category = "io-module"
+source = "Weidmüller manual u-remote 1432790000/33/11.2026: data width of the I/O modules on the UR20-FBC-MOD-TCP and the overview of module IDs (annex)"
+
+[[port]]
+bus = "weidmuller-u-remote"
+role = "module"
+
+[process]
+kind = "bytes"
+input_bytes = 20
+output_bytes = 12
+
+# What the coupler lists in its current module list (0x2A00), two registers per module.
+[identity.modbus]
+module_id = 0x088128EE
+
+[description]
+nb = "2 frekvenstellere 100 kHz."
+en = "2 frequency counters 100 kHz."

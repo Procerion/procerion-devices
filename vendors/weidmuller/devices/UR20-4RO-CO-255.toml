@@ -1,0 +1,21 @@
+article = "UR20-4RO-CO-255"
+name = "4 relays, changeover, 255 V"
+category = "io-module"
+source = "Weidmüller manual u-remote 1432790000/33/11.2026: data width of the I/O modules on the UR20-FBC-MOD-TCP and the overview of module IDs (annex)"
+
+[[port]]
+bus = "weidmuller-u-remote"
+role = "module"
+
+[process]
+kind = "digital"
+inputs = 0
+outputs = 4
+
+# What the coupler lists in its current module list (0x2A00), two registers per module.
+[identity.modbus]
+module_id = 0x01062FA0
+
+[description]
+nb = "4 releer, veksel, 255 V."
+en = "4 relays, changeover, 255 V."

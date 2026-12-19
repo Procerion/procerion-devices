@@ -1,0 +1,11 @@
+id = "modbus-tcp"
+name = "Modbus TCP"
+kind = "network"
+
+[[link]]
+upstream = "client"
+downstream = "server"
+
+[description]
+nb = "En klient (for eksempel en PLS) leser og skriver registrene til en eller flere servere (for eksempel en kobler) over Ethernet."
+en = "A client (for example a PLC) reads and writes the registers of one or more servers (for example a coupler) over Ethernet."

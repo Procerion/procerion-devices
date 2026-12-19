@@ -1,0 +1,12 @@
+id = "phoenix-inline"
+name = "Phoenix Contact Inline local bus"
+kind = "backplane"
+vendor = "phoenix-contact"
+
+[[link]]
+upstream = "head"
+downstream = "module"
+
+[description]
+nb = "Den lokale bussen i Inline. Ingen moduler i katalogen ennå; prosessbildets oppbygging er ikke lagt inn."
+en = "The Inline local bus. No modules in the catalog yet; the process image layout is not described yet."

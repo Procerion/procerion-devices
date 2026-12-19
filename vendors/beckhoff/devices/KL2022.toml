@@ -1,0 +1,23 @@
+article = "KL2022"
+name = "2 DO 24 V 2 A"
+category = "io-module"
+source = "Beckhoff product page and Bus Terminal documentation (KL1xxx, KL2xxx, KL4xxx); process image as the BK11x0 manual's 'Process image example' (complex mapping, word alignment); module ident from ESI file Beckhoff BKxxxx MDP/BKxxxxModules.xml"
+
+[[port]]
+bus = "beckhoff-kbus"
+role = "module"
+
+[process]
+kind = "digital"
+inputs = 0
+outputs = 2
+
+# The BK1120 reports the module ident of the group (KL2xx2: 2 digital outputs), not the article.
+[identity.ethercat]
+module_ident = 0x8202
+
+[description]
+nb = "Digital utgang, 2 kanaler, 24 V DC, 2 A per kanal, kortslutningssikker (én bit per kanal)."
+en = "Digital output, 2 channels, 24 V DC, 2 A per channel, short-circuit proof (one bit per channel)."
+de = "Digitalausgang, 2 Kanäle, 24 V DC, 2 A pro Kanal, kurzschlussfest (ein Bit pro Kanal)."
+fr = "Sortie TOR, 2 voies, 24 V DC, 2 A par voie, protégée contre les courts-circuits (un bit par voie)."

@@ -1,0 +1,21 @@
+article = "UR20-8DO-P-2W-HD"
+name = "8 DO 24 V DC, p-switching, 2-wire, high density"
+category = "io-module"
+source = "Weidmüller manual u-remote 1432790000/33/11.2026: data width of the I/O modules on the UR20-FBC-MOD-TCP and the overview of module IDs (annex)"
+
+[[port]]
+bus = "weidmuller-u-remote"
+role = "module"
+
+[process]
+kind = "digital"
+inputs = 0
+outputs = 8
+
+# What the coupler lists in its current module list (0x2A00), two registers per module.
+[identity.modbus]
+module_id = 0x01192FC8
+
+[description]
+nb = "8 DO 24 V DC, PNP, 2-leder, høy tetthet."
+en = "8 DO 24 V DC, p-switching, 2-wire, high density."

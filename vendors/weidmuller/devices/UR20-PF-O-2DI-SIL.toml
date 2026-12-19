@@ -1,0 +1,21 @@
+article = "UR20-PF-O-2DI-SIL"
+name = "Safe power feed-in, 2 DI, SIL"
+category = "io-module"
+source = "Weidmüller manual u-remote 1432790000/33/11.2026: data width of the I/O modules on the UR20-FBC-MOD-TCP and the overview of module IDs (annex)"
+
+[[port]]
+bus = "weidmuller-u-remote"
+role = "module"
+
+[process]
+kind = "bytes"
+input_bytes = 4
+output_bytes = 0
+
+# What the coupler lists in its current module list (0x2A00), two registers per module.
+[identity.modbus]
+module_id = 0x18039F43
+
+[description]
+nb = "Sikker innmating, 2 DI, SIL."
+en = "Safe power feed-in, 2 DI, SIL."

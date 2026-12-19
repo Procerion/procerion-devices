@@ -1,0 +1,18 @@
+article = "750-403"
+name = "4 DI"
+category = "io-module"
+
+[[port]]
+bus = "wago-kbus"
+role = "module"
+
+[process]
+kind = "digital"
+inputs = 4
+outputs = 0
+
+[description]
+nb = "Digital inngang, 4 kanaler (én bit per kanal)."
+en = "Digital input, 4 channels (one bit per channel)."
+de = "Digitaleingang, 4 Kanäle (ein Bit pro Kanal)."
+fr = "Entrée TOR, 4 voies (un bit par voie)."

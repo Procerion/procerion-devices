@@ -1,0 +1,28 @@
+article = "750-375"
+name = "Fieldbus Coupler PROFINET IO"
+category = "coupler"
+source = "WAGO 750-375 product page and manual; the identity is what the coupler answers in DCP"
+max_modules = 250
+
+[[port]]
+bus = "wago-kbus"
+role = "head"
+
+[[port]]
+bus = "profinet"
+role = "device"
+
+[[port]]
+bus = "ethernet"
+role = "node"
+
+[description]
+nb = "PROFINET IO-kobler med to porter og opptil 250 I/O-moduler på K-bus. Modulene, submodulene og parametrene kommer fra WAGOs GSDML-fil, som du importerer i Studio (egne enheter)."
+en = "PROFINET IO coupler with two ports and up to 250 I/O modules on the K-bus. The modules, submodules and parameters come from WAGO's GSDML file, which you import in Studio (own devices)."
+de = "PROFINET IO-Koppler mit zwei Ports und bis zu 250 I/O-Modulen am K-Bus. Module, Submodule und Parameter stammen aus der GSDML-Datei von WAGO, die Sie in Studio importieren (eigene Geräte)."
+fr = "Coupleur PROFINET IO à deux ports avec jusqu'à 250 modules d'E/S sur le K-bus. Les modules, sous-modules et paramètres viennent du fichier GSDML de WAGO, que vous importez dans Studio (appareils propres)."
+
+# What the coupler answers in DCP (the same for the whole 750/753 family).
+[identity.profinet]
+vendor_id = "0x011d"
+device_id = "0x02ee"

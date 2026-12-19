@@ -1,0 +1,21 @@
+article = "UR20-16DI-N"
+name = "16 DI 24 V DC, n-switching"
+category = "io-module"
+source = "Weidmüller manual u-remote 1432790000/33/11.2026: data width of the I/O modules on the UR20-FBC-MOD-TCP and the overview of module IDs (annex)"
+
+[[port]]
+bus = "weidmuller-u-remote"
+role = "module"
+
+[process]
+kind = "digital"
+inputs = 16
+outputs = 0
+
+# What the coupler lists in its current module list (0x2A00), two registers per module.
+[identity.modbus]
+module_id = 0x000C9FC2
+
+[description]
+nb = "16 DI 24 V DC, NPN."
+en = "16 DI 24 V DC, n-switching."

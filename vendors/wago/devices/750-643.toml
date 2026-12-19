@@ -1,0 +1,25 @@
+article = "750-643"
+name = "MP-Bus Master Module"
+category = "io-module"
+note = "FB_MPBUS (libraries/wago-mpbus)"
+source = "WAGO manual 750-643 MP-Bus Master Module, version 1.3.0"
+
+[[port]]
+bus = "wago-kbus"
+role = "module"
+
+[process]
+kind = "bytes"
+input_bytes = 8
+output_bytes = 8
+
+[block]
+fb = "FB_MPBUS"
+library = "wago-mpbus"
+inputs = ", Enable := TRUE"
+
+[description]
+nb = "MP-Bus-master for spjeld- og ventilmotorer. 8 byte inn og 8 byte ut; Procerion-blokken FB_MPBUS driver den."
+en = "MP-Bus master for damper and valve actuators. 8 bytes in and 8 bytes out; the Procerion block FB_MPBUS drives it."
+de = "MP-Bus-Master für Klappen- und Ventilantriebe. 8 Byte Ein- und 8 Byte Ausgang; der Procerion-Baustein FB_MPBUS steuert ihn."
+fr = "Maître MP-Bus pour servomoteurs de registres et de vannes. 8 octets en entrée et 8 en sortie ; le bloc Procerion FB_MPBUS le pilote."

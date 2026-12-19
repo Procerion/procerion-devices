@@ -1,0 +1,21 @@
+article = "UR20-15AI-U-16-DIAG"
+name = "15 AI voltage, 16 bit, diagnostics"
+category = "io-module"
+source = "Weidmüller manual u-remote 1432790000/33/11.2026: data width of the I/O modules on the UR20-FBC-MOD-TCP and the overview of module IDs (annex)"
+
+[[port]]
+bus = "weidmuller-u-remote"
+role = "module"
+
+[process]
+kind = "bytes"
+input_bytes = 9
+output_bytes = 1
+
+# What the coupler lists in its current module list (0x2A00), two registers per module.
+[identity.modbus]
+module_id = 0x04297540
+
+[description]
+nb = "15 AI spenning, 16 bit, diagnose."
+en = "15 AI voltage, 16 bit, diagnostics."

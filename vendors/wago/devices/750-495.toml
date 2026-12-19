@@ -1,0 +1,25 @@
+article = "750-495"
+name = "3-Phase Power Measurement"
+category = "io-module"
+note = "FB_POWER_495 (libraries/wago-power)"
+source = "WAGO manual 750-495/040-00x 3-Phase Power Measurement Module, version 1.2.0"
+
+[[port]]
+bus = "wago-kbus"
+role = "module"
+
+[process]
+kind = "bytes"
+input_bytes = 24
+output_bytes = 24
+
+[block]
+fb = "FB_POWER_495"
+library = "wago-power"
+inputs = ", Enable := TRUE"
+
+[description]
+nb = "Trefase effektmåling, 690 V AC, 1 A (5 A for /000-001). 24 byte inn og 24 byte ut; Procerion-blokken FB_POWER_495 leser spenninger, strømmer, effekt, frekvens og cos φ."
+en = "3-phase power measurement, 690 V AC, 1 A (5 A for /000-001). 24 bytes in and 24 bytes out; the Procerion block FB_POWER_495 reads voltages, currents, power, frequency and cos φ."
+de = "3-Phasen-Leistungsmessung, 690 V AC, 1 A (5 A bei /000-001). 24 Byte Ein- und 24 Byte Ausgang; der Procerion-Baustein FB_POWER_495 liest Spannungen, Ströme, Leistung, Frequenz und cos φ."
+fr = "Mesure de puissance triphasée, 690 V AC, 1 A (5 A pour /000-001). 24 octets en entrée et 24 en sortie ; le bloc Procerion FB_POWER_495 lit tensions, courants, puissance, fréquence et cos φ."

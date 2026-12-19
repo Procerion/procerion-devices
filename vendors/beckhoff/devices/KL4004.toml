@@ -1,0 +1,23 @@
+article = "KL4004"
+name = "4 AO 0–10 V"
+category = "io-module"
+source = "Beckhoff product page and Bus Terminal documentation (KL1xxx, KL2xxx, KL4xxx); process image as the BK11x0 manual's 'Process image example' (complex mapping, word alignment); module ident from ESI file Beckhoff BKxxxx MDP/BKxxxxModules.xml"
+note = "Complex mapping (BK1120 default): per channel a control/status byte with an alignment byte, then the 16-bit value."
+
+[[port]]
+bus = "beckhoff-kbus"
+role = "module"
+
+[process]
+kind = "bytes"
+input_bytes = 16
+output_bytes = 16
+
+[identity.ethercat]
+module_ident = 0x0fa4
+
+[description]
+nb = "Analog utgang, 4 kanaler, 0–10 V, 12 bit, uten strømskinner."
+en = "Analog output, 4 channels, 0–10 V, 12 bit, no power contacts."
+de = "Analogausgang, 4 Kanäle, 0–10 V, 12 Bit, ohne Powerkontakte."
+fr = "Sortie analogique, 4 voies, 0–10 V, 12 bits, sans contacts de puissance."

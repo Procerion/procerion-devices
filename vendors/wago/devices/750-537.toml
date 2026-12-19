@@ -1,0 +1,19 @@
+article = "750-537"
+name = "8 DO, diagnose"
+category = "io-module"
+
+[[port]]
+bus = "wago-kbus"
+role = "module"
+
+[process]
+kind = "digital"
+inputs = 8
+outputs = 8
+diagnostics = true
+
+[description]
+nb = "Digital utgang, 8 kanaler, med 8 diagnosebit i inngangsområdet."
+en = "Digital output, 8 channels, with 8 diagnostic bits in the input area."
+de = "Digitalausgang, 8 Kanäle, mit 8 Diagnosebits im Eingangsbereich."
+fr = "Sortie TOR, 8 voies, avec 8 bits de diagnostic dans la zone d'entrée."

@@ -1,0 +1,11 @@
+id = "ethernet-ip"
+name = "EtherNet/IP"
+kind = "network"
+
+[[link]]
+upstream = "scanner"
+downstream = "adapter"
+
+[description]
+nb = "En scanner (for eksempel en PLS) åpner en klasse 1-forbindelse til assemblyene i en adapter (I/O-kobler, frekvensomformer, ventilterminal) og utveksler inngangs- og utgangsdata syklisk over UDP 2222."
+en = "A scanner (for example a PLC) opens a class 1 connection to the assemblies of an adapter (I/O coupler, drive, valve terminal) and exchanges input and output data cyclically over UDP 2222."

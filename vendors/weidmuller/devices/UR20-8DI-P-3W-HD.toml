@@ -1,0 +1,21 @@
+article = "UR20-8DI-P-3W-HD"
+name = "8 DI 24 V DC, p-switching, 3-wire, high density"
+category = "io-module"
+source = "Weidmüller manual u-remote 1432790000/33/11.2026: data width of the I/O modules on the UR20-FBC-MOD-TCP and the overview of module IDs (annex)"
+
+[[port]]
+bus = "weidmuller-u-remote"
+role = "module"
+
+[process]
+kind = "digital"
+inputs = 8
+outputs = 0
+
+# What the coupler lists in its current module list (0x2A00), two registers per module.
+[identity.modbus]
+module_id = 0x00031FC1
+
+[description]
+nb = "8 DI 24 V DC, PNP, 3-leder, høy tetthet."
+en = "8 DI 24 V DC, p-switching, 3-wire, high density."

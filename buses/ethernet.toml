@@ -1,0 +1,11 @@
+id = "ethernet"
+name = "Ethernet"
+kind = "network"
+
+[[link]]
+upstream = "node"
+downstream = "node"
+
+[description]
+nb = "Den fysiske nettverkskoblingen. Protokollene (Modbus TCP og andre) er egne busser."
+en = "The physical network connection. The protocols (Modbus TCP and others) are buses of their own."

@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="14.8mm" height="100mm" viewBox="-2.8 0 14.8 100" role="img" aria-labelledby="title description">
+  <title id="title">WAGO 750-652 – Procerion Device View</title>
+  <desc id="description">Frontillustrasjon med 12 mm husbredde og sidehaker 2,8 mm til venstre for huset.</desc>
+  <defs>
+    <linearGradient id="housing">
+      <stop stop-color="#9ba5ad"/>
+      <stop offset=".19" stop-color="#dce1e4"/>
+      <stop offset=".8" stop-color="#edf0f1"/>
+      <stop offset="1" stop-color="#9da8b1"/>
+    </linearGradient>
+    <linearGradient id="socket" x2="0%" y2="100%">
+      <stop stop-color="#131b22"/>
+      <stop offset=".72" stop-color="#242e36"/>
+      <stop offset="1" stop-color="#596570"/>
+    </linearGradient>
+    <g id="indicator">
+      <rect width="2.4" height="1.3" rx=".45" fill="#536764"/>
+      <rect x=".3" y=".22" width="1.8" height=".38" rx=".19" fill="#879e95"/>
+    </g>
+    <g id="terminal">
+      <circle r="1.75" fill="#adb6bd"/>
+      <circle cy=".08" r="1.4" fill="url(#socket)"/>
+      <rect x="-.64" y=".36" width="1.28" height=".24" rx=".12" fill="#85919a"/>
+    </g>
+  </defs>
+
+  <!-- Slissen i haken går fra x=-1.7 til x=0. Ved 12 mm deling
+       ligger den over forhøyningen x=10.4–12 på nabokortet. -->
+  <defs>
+    <g id="end-hook">
+      <path d="M 1 0 H -1.8 Q -2.8 0 -2.8 1 V 2.55 Q -2.8 3 -2.35 3 H -1.7 V 1.35 Q -1.7 1.05 -1.4 1.05 H 1 Z" fill="#405965"/>
+      <path d="M -2.45 2.4 V 1 Q -2.45 .35 -1.8 .35 H -.15" fill="none" stroke="#93b3b9" stroke-width=".22" stroke-linecap="round"/>
+    </g>
+    <g id="end-catch">
+      <path d="M 10.4 3.35 V 2 Q 10.4 1.6 10.8 1.6 H 11.6 Q 12 1.6 12 2 V 3.35 Z" fill="#8d9ca7"/>
+      <path d="M 10.55 3.1 V 2 Q 10.55 1.8 10.85 1.8 H 11.55" fill="none" stroke="#e7eef2" stroke-width=".2" stroke-linecap="round"/>
+    </g>
+  </defs>
+
+  <g id="left-edge-tabs" fill="#768591">
+    <rect x="-2.4" y="54.45" width="2.7" height=".4" rx=".12"/>
+    <rect x="-2.4" y="72.85" width="2.7" height=".4" rx=".12"/>
+    <rect x="-2.4" y="91.15" width="2.7" height=".4" rx=".12"/>
+  </g>
+  <g id="left-coupling-hooks">
+    <use href="#end-hook"/>
+    <use href="#end-hook" transform="translate(0 100) scale(1 -1)"/>
+  </g>
+
+  <!-- Recessed shoulders expose the raised catches at the right-hand ends.
+       The right-hand datum is x=12 through the central housing. -->
+  <path d="M .9 .05 H 8.8 Q 9.15 .05 9.15 .4 V 2.82 Q 9.15 3.2 9.53 3.2 H 11.6 Q 12 3.2 12 3.6 V 96.4 Q 12 96.8 11.6 96.8 H 9.53 Q 9.15 96.8 9.15 97.18 V 99.6 Q 9.15 99.95 8.8 99.95 H .9 Q 0 99.95 0 99.05 V .95 Q 0 .05 .9 .05 Z" fill="#47535e"/>
+  <path d="M 1 .45 H 8.65 V 2.85 Q 8.65 3.62 9.45 3.62 H 11.6 V 96.38 H 9.45 Q 8.65 96.38 8.65 97.15 V 99.55 H 1 Q .4 99.55 .4 98.95 V 1.05 Q .4 .45 1 .45 Z" fill="url(#housing)"/>
+  <g id="right-coupling-catches">
+    <use href="#end-catch"/>
+    <use href="#end-catch" transform="translate(0 100) scale(1 -1)"/>
+  </g>
+  <rect x=".9" y="4.2" width="10.2" height="7.3" rx=".7" fill="#293640"/>
+  <text x="6" y="8.8" fill="#f1f6f7" font-family="Arial, sans-serif" font-size="1.95" font-weight="700" text-anchor="middle">750-652</text>
+  <rect x="1.65" y="9.7" width="8.7" height=".45" rx=".2" fill="#54b6a2"/>
+  <rect x=".7" y="12.1" width="10.6" height="13.9" rx=".75" fill="#35434d"/>
+  <g>
+    <use href="#indicator" x="1.5" y="13.6"/>
+    <use href="#indicator" x="6.5" y="13.6"/>
+    <use href="#indicator" x="1.5" y="16.7"/>
+    <use href="#indicator" x="6.5" y="16.7"/>
+    <use href="#indicator" x="1.5" y="19.8"/>
+    <use href="#indicator" x="6.5" y="19.8"/>
+    <use href="#indicator" x="1.5" y="22.9"/>
+    <use href="#indicator" x="6.5" y="22.9"/>
+  </g>
+  <rect x=".65" y="29" width="10.7" height="65" rx=".85" fill="#b7c2ca"/>
+  <g fill="#e4e9ed">
+    <rect x="1.05" y="29.8" width="9.9" height="11.8" rx=".65"/>
+    <rect x="1.05" y="45.8" width="9.9" height="11.8" rx=".65"/>
+    <rect x="1.05" y="64.2" width="9.9" height="11.8" rx=".65"/>
+    <rect x="1.05" y="82.6" width="9.9" height="10.5" rx=".65"/>
+  </g>
+  <g id="terminals">
+    <use href="#terminal" x="3.5" y="35.7"/>
+    <use href="#terminal" x="8.5" y="35.7"/>
+    <use href="#terminal" x="3.5" y="51.7"/>
+    <use href="#terminal" x="8.5" y="51.7"/>
+    <use href="#terminal" x="3.5" y="70.1"/>
+    <use href="#terminal" x="8.5" y="70.1"/>
+    <use href="#terminal" x="3.5" y="87.85"/>
+    <use href="#terminal" x="8.5" y="87.85"/>
+  </g>
+  <text x="6" y="96.8" fill="#35424c" font-family="Arial, sans-serif" font-size="1.55" font-weight="700" text-anchor="middle">RS-232/485</text>
+</svg>

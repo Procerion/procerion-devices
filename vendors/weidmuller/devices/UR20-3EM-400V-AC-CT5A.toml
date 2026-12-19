@@ -1,0 +1,21 @@
+article = "UR20-3EM-400V-AC-CT5A"
+name = "Energy meter, 3 phases, 400 V AC, current transformer 5 A"
+category = "io-module"
+source = "Weidmüller manual u-remote 1432790000/33/11.2026: data width of the I/O modules on the UR20-FBC-MOD-TCP and the overview of module IDs (annex)"
+
+[[port]]
+bus = "weidmuller-u-remote"
+role = "module"
+
+[process]
+kind = "bytes"
+input_bytes = 32
+output_bytes = 8
+
+# What the coupler lists in its current module list (0x2A00), two registers per module.
+[identity.modbus]
+module_id = 0x04263566
+
+[description]
+nb = "Energimåler, 3 faser, 400 V AC, strømtrafo 5 A."
+en = "Energy meter, 3 phases, 400 V AC, current transformer 5 A."

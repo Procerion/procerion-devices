@@ -1,0 +1,21 @@
+article = "UR20-4AI-TC-CJT-DIAG"
+name = "4 AI thermocouple with cold junction, diagnostics"
+category = "io-module"
+source = "Weidmüller manual u-remote 1432790000/33/11.2026: data width of the I/O modules on the UR20-FBC-MOD-TCP and the overview of module IDs (annex)"
+
+[[port]]
+bus = "weidmuller-u-remote"
+role = "module"
+
+[process]
+kind = "bytes"
+input_bytes = 16
+output_bytes = 0
+
+# What the coupler lists in its current module list (0x2A00), two registers per module.
+[identity.modbus]
+module_id = 0x042B1545
+
+[description]
+nb = "4 AI termoelement med kaldt punkt, diagnose."
+en = "4 AI thermocouple with cold junction, diagnostics."

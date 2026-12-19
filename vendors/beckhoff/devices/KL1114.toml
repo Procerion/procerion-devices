@@ -1,0 +1,23 @@
+article = "KL1114"
+name = "4 DI 24 V 0.2 ms"
+category = "io-module"
+source = "Beckhoff product page and Bus Terminal documentation (KL1xxx, KL2xxx, KL4xxx); process image as the BK11x0 manual's 'Process image example' (complex mapping, word alignment); module ident from ESI file Beckhoff BKxxxx MDP/BKxxxxModules.xml"
+
+[[port]]
+bus = "beckhoff-kbus"
+role = "module"
+
+[process]
+kind = "digital"
+inputs = 4
+outputs = 0
+
+# The BK1120 reports the module ident of the group (KL1xx4: 4 digital inputs), not the article.
+[identity.ethercat]
+module_ident = 0x8401
+
+[description]
+nb = "Digital inngang, 4 kanaler, 24 V DC, filter 0,2 ms, 2-/3-leder (én bit per kanal)."
+en = "Digital input, 4 channels, 24 V DC, 0.2 ms filter, 2-/3-wire (one bit per channel)."
+de = "Digitaleingang, 4 Kanäle, 24 V DC, Filter 0,2 ms, 2-/3-Leiter (ein Bit pro Kanal)."
+fr = "Entrée TOR, 4 voies, 24 V DC, filtre 0,2 ms, 2/3 fils (un bit par voie)."

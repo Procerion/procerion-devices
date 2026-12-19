@@ -1,0 +1,21 @@
+article = "UR20-4DI-2W-230V-AC"
+name = "4 DI 230 V AC, 2-wire"
+category = "io-module"
+source = "Weidmüller manual u-remote 1432790000/33/11.2026: data width of the I/O modules on the UR20-FBC-MOD-TCP and the overview of module IDs (annex)"
+
+[[port]]
+bus = "weidmuller-u-remote"
+role = "module"
+
+[process]
+kind = "digital"
+inputs = 4
+outputs = 0
+
+# What the coupler lists in its current module list (0x2A00), two registers per module.
+[identity.modbus]
+module_id = 0x00169F84
+
+[description]
+nb = "4 DI 230 V AC, 2-leder."
+en = "4 DI 230 V AC, 2-wire."

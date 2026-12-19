@@ -1,0 +1,45 @@
+article = "UR20-FBC-MOD-TCP"
+name = "Fieldbus coupler Modbus TCP"
+category = "coupler"
+source = "Weidmüller manual u-remote 1432790000/33/11.2026, Modbus TCP fieldbus coupler: register table, packed process data, watchdog registers, module list and module offsets"
+max_modules = 64
+
+[[port]]
+bus = "weidmuller-u-remote"
+role = "head"
+
+[[port]]
+bus = "modbus-tcp"
+role = "server"
+
+[[port]]
+bus = "ethernet"
+role = "node"
+
+[identity.modbus]
+module_list = "0x2A00"
+
+# The packed process data: inputs from register 0 (0x0000-0x01FF), outputs from 0x0800
+# (0x0800-0x09FF), the modules in slot order, byte by byte, a module of two bytes or more on a
+# whole register. The image lengths in bits are in 0x1010 (outputs) and 0x1011 (inputs). The
+# watchdog runs from 0x1120 (10 ms steps, 0 = off) and is kept alive by a rising edge on bit 0
+# of 0x1121; a rising edge on bit 8 starts an expired one again (0x1030 = 0). The coupler lists
+# its modules as 32-bit IDs from 0x2A00 (count in 0x27FE) and each module's bit offsets of its
+# outputs (from 0x8000) and inputs from 0x2B00. Data format Motorola (the default in 0x1137).
+[communication.modbus]
+profile = "process-image"
+packing = "slot-order"
+inputs = { function = "input", start = 0 }
+outputs = { function = "holding", start = "0x0800" }
+image_sizes = { out_bits = "0x1010", in_bits = "0x1011" }
+watchdog = { kind = "timer", time = "0x1120", reset = "0x1121", remaining = "0x1030", unit_ms = 10 }
+module_list = { kind = "identifiers", count = "0x27FE", start = "0x2A00", offsets = "0x2B00", output_base = "0x8000" }
+
+[diagnostics.modbus]
+lost = "inputs keep their last values; the coupler's watchdog stops the output data, and register 0x1135 says what the outputs do (all off by default)"
+
+[description]
+nb = "Feltbusskobler for Modbus TCP med opptil 64 u-remote-moduler. Modulene ligger i slotrekkefølge i prosessbildet, byte for byte, en modul på to byte eller mer på et helt register."
+en = "Modbus TCP fieldbus coupler with up to 64 u-remote modules. The modules lie in slot order in the process image, byte by byte, a module of two bytes or more on a whole register."
+de = "Feldbuskoppler für Modbus TCP mit bis zu 64 u-remote-Modulen. Die Module liegen in Steckplatzreihenfolge im Prozessabbild, byteweise, ein Modul mit zwei oder mehr Bytes auf einem ganzen Register."
+fr = "Coupleur de bus de terrain Modbus TCP pour jusqu'à 64 modules u-remote. Les modules se suivent dans l'image process dans l'ordre des emplacements, octet par octet, un module de deux octets ou plus sur un registre entier."

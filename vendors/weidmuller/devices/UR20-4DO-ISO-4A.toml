@@ -1,0 +1,21 @@
+article = "UR20-4DO-ISO-4A"
+name = "4 DO 4 A, isolated"
+category = "io-module"
+source = "Weidmüller manual u-remote 1432790000/33/11.2026: data width of the I/O modules on the UR20-FBC-MOD-TCP and the overview of module IDs (annex)"
+
+[[port]]
+bus = "weidmuller-u-remote"
+role = "module"
+
+[process]
+kind = "digital"
+inputs = 0
+outputs = 4
+
+# What the coupler lists in its current module list (0x2A00), two registers per module.
+[identity.modbus]
+module_id = 0x011C2FA0
+
+[description]
+nb = "4 DO 4 A, isolert."
+en = "4 DO 4 A, isolated."

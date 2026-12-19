@@ -1,0 +1,11 @@
+id = "bacnet-ip"
+name = "BACnet/IP"
+kind = "network"
+
+[[link]]
+upstream = "client"
+downstream = "server"
+
+[description]
+nb = "En klient (for eksempel en PLS) leser og skriver objektene til BACnet-enheter (regulatorer, aggregater, målere) over UDP 47808, også enheter på MS/TP bak en BACnet-ruter."
+en = "A client (for example a PLC) reads and writes the objects of BACnet devices (controllers, air handling units, meters) over UDP 47808, also devices on MS/TP behind a BACnet router."

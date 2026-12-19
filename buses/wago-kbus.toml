@@ -1,0 +1,13 @@
+id = "wago-kbus"
+name = "WAGO I/O System 750/753 local bus (K-bus)"
+kind = "backplane"
+vendor = "wago"
+layout = "wago-750"
+
+[[link]]
+upstream = "head"
+downstream = "module"
+
+[description]
+nb = "Den lokale bussen mellom en WAGO-kontroller eller -kobler og I/O-modulene ved siden av den. Ordmoduler ligger først i prosessbildet, så de digitale bitene pakket."
+en = "The local bus between a WAGO controller or coupler and the I/O modules next to it. Word modules come first in the process image, then the digital bits packed."

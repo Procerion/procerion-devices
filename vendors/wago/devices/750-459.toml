@@ -1,0 +1,18 @@
+article = "750-459"
+name = "4 AI"
+category = "io-module"
+
+[[port]]
+bus = "wago-kbus"
+role = "module"
+
+[process]
+kind = "analog"
+inputs = 4
+outputs = 0
+
+[description]
+nb = "Analog inngang, 4 kanaler (ett ord per kanal)."
+en = "Analog input, 4 channels (one word per channel)."
+de = "Analogeingang, 4 Kanäle (ein Wort pro Kanal)."
+fr = "Entrée analogique, 4 voies (un mot par voie)."

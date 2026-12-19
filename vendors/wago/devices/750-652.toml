@@ -1,0 +1,25 @@
+article = "750-652"
+name = "Serial Interface RS-232 / RS-485"
+category = "io-module"
+note = "FB_SERIAL_24 (libraries/wago-serial, Layout := 1)"
+source = "WAGO manual 750-652 Serial Interface RS-232 / RS-485, version 2.0.0"
+
+[[port]]
+bus = "wago-kbus"
+role = "module"
+
+[process]
+kind = "bytes"
+input_bytes = 24
+output_bytes = 24
+
+[block]
+fb = "FB_SERIAL_24"
+library = "wago-serial"
+inputs = ", Enable := TRUE, Layout := 1"
+
+[description]
+nb = "Seriellgrensesnitt RS-232 / RS-485, konfigurerbart. Her i 24-byte-oppsettet; Procerion-blokken FB_SERIAL_24 driver det."
+en = "Serial interface RS-232 / RS-485, configurable. Here in the 24-byte layout; the Procerion block FB_SERIAL_24 drives it."
+de = "Serielle Schnittstelle RS-232 / RS-485, konfigurierbar. Hier im 24-Byte-Layout; der Procerion-Baustein FB_SERIAL_24 steuert sie."
+fr = "Interface série RS-232 / RS-485, configurable. Ici en disposition 24 octets ; le bloc Procerion FB_SERIAL_24 la pilote."

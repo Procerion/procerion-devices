@@ -1,0 +1,14 @@
+id = "beckhoff-ebus"
+name = "E-bus"
+kind = "backplane"
+vendor = "beckhoff"
+
+[[link]]
+upstream = "head"
+downstream = "module"
+
+[description]
+nb = "Beckhoffs bakplan for EtherCAT-terminaler (EL, ES): terminalene er EtherCAT-slaver i rekke etter kobleren."
+en = "Beckhoff's backplane for EtherCAT terminals (EL, ES): the terminals are EtherCAT slaves in a row after the coupler."
+de = "Beckhoffs Rückwandbus für EtherCAT-Klemmen (EL, ES): Die Klemmen sind EtherCAT-Slaves in Reihe hinter dem Koppler."
+fr = "Le fond de panier Beckhoff pour les borniers EtherCAT (EL, ES) : les borniers sont des esclaves EtherCAT à la suite du coupleur."

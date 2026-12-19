@@ -1,0 +1,18 @@
+article = "750-501"
+name = "2 DO"
+category = "io-module"
+
+[[port]]
+bus = "wago-kbus"
+role = "module"
+
+[process]
+kind = "digital"
+inputs = 0
+outputs = 2
+
+[description]
+nb = "Digital utgang, 2 kanaler (én bit per kanal)."
+en = "Digital output, 2 channels (one bit per channel)."
+de = "Digitalausgang, 2 Kanäle (ein Bit pro Kanal)."
+fr = "Sortie TOR, 2 voies (un bit par voie)."

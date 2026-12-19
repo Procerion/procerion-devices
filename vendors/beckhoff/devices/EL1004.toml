@@ -1,0 +1,23 @@
+article = "EL1004"
+name = "4 DI 24 V DC, 3 ms"
+category = "io-module"
+source = "Beckhoff product page; the identity is what the terminal reports in a scan. Typed process data objects: import Beckhoff's ESI file in Studio (own devices)."
+
+[[port]]
+bus = "beckhoff-ebus"
+role = "module"
+
+[process]
+kind = "digital"
+inputs = 4
+outputs = 0
+
+[identity.ethercat]
+vendor_id = 0x00000002
+product_code = 0x03ec3052
+
+[description]
+nb = "Digital inngang, 4 kanaler, 24 V DC, filter 3 ms (én bit per kanal)."
+en = "Digital input, 4 channels, 24 V DC, 3 ms filter (one bit per channel)."
+de = "Digitaleingang, 4 Kanäle, 24 V DC, Filter 3 ms (ein Bit pro Kanal)."
+fr = "Entrée TOR, 4 voies, 24 V DC, filtre 3 ms (un bit par voie)."

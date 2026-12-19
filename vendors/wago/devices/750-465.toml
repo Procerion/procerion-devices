@@ -1,0 +1,18 @@
+article = "750-465"
+name = "2 AI"
+category = "io-module"
+
+[[port]]
+bus = "wago-kbus"
+role = "module"
+
+[process]
+kind = "analog"
+inputs = 2
+outputs = 0
+
+[description]
+nb = "Analog inngang, 2 kanaler (ett ord per kanal)."
+en = "Analog input, 2 channels (one word per channel)."
+de = "Analogeingang, 2 Kanäle (ein Wort pro Kanal)."
+fr = "Entrée analogique, 2 voies (un mot par voie)."
